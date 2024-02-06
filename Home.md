@@ -12,6 +12,7 @@ Here is a series of tutorials on several aspects of Eukfinder.
 
 ### 4. How to install PLAST
 
-### 5. How to install acc2tax
+### 5. * [How to install acc2tax]
+https://github.com/RogerLab/Eukfinder/wiki/How-to-install-MyCC
 
 ### 6. How to install MyCC
