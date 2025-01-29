@@ -1,14 +1,14 @@
 Welcome to the Eukfinder Wiki Page. 
 
 # Table of Contents 
-1. [About Eukfinder](https://github.com/dzhao2019/Eukfinder-Test/wiki/About-Eukfinder)
-2. [Manual](https://github.com/dzhao2019/Eukfinder-Test/wiki/Manual)
-   - [Read-Preparation-Step](https://github.com/RogerLab/Eukfinder/wiki/Read-Preparation-Step)
+1. [About Eukfinder](https://github.com/RogerLab/Eukfinder/wiki/About-Eukfinder)
+2. [Manual](https://github.com/RogerLab/Eukfinder/wiki/Manual)
+   - [Run-Eukfinder-for-short-reads-preparation](https://github.com/RogerLab/Eukfinder/wiki/Run-Eukfinder-for-short-reads-preparation)
    - [Run-Eukfinder-for-Illumina-short-reads](https://github.com/RogerLab/Eukfinder/wiki/Run-Eukfinder-for-Illumina-short-reads)
    - [Run-Eukfinder-for-Long-reads-or-MAGs](https://github.com/RogerLab/Eukfinder/wiki/Run-Eukfinder-for-Long-reads-or-MAGs)
    - [Test-files](https://github.com/RogerLab/Eukfinder/wiki/Test-files)
 3. [FAQ](https://github.com/RogerLab/Eukfinder/wiki/FAQ)
-4. [Related tools](https://github.com/dzhao2019/Eukfinder-Test/wiki/Related-tools)
+4. [Related tools](https://github.com/RogerLab/Eukfinder/wiki/Related-tools)
 
 # PUBLICATIONS
 The Eukfinder paper has been published in bioRxiv as of December, 2023: [Eukfinder: a pipeline to retrieve microbial eukaryote genomes from metagenomic sequencing data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0)
