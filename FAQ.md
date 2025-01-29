@@ -12,11 +12,11 @@ _Updated: 01/25/2025 (page in progress)_
 ***
 
 # Table of Contents
-1. [**Installation FAQ**](#installation FAQ)
-2. [**Downloads FAQ**](#downloads FAQ)
+1. [**Installation FAQ**](#installation_FAQ)
+2. [**Downloads FAQ**](#downloads_FAQ)
 3. [**Eukfinder FAQ**](#eukfinder_FAQ)
-4. [**Building Databases**](#building databases)
-4. [**Output FAQ**](#output FAQ)
+4. [**Building Databases**](#building_databases)
+4. [**Output FAQ**](#output_FAQ)
 
 Installation FAQ
 ================
