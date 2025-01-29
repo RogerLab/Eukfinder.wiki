@@ -3,31 +3,33 @@
 # Examples
 
 ## 1. Preparation steps for short reads: run Trimmomatics, Bowtie2, Centrifuge
-###   Input files: paired fastq files and host genome [short_reads](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_dataset/)
+### Input files
+paired fastq files and host genome [short_reads](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_dataset/)
 <p>&nbsp;EUnkBact_overlap.al-con.ht2.R.1.fastq </p>
 <p>&nbsp;EUnkBact_overlap.al-con.ht2.R.2.fastq </p>
 <p>&nbsp;test.host.fasta </p>
 
 
-###   Output files:[prep output](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
-<p>Two paired fastq files and one unpaired fastq file</p>
+### Output files
+[prep output](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
+- <p>Two paired fastq files and one unpaired fastq file</p>
 <p>&nbsp;&nbsp;read_prep_p.1.fastq</p>
 <p>&nbsp;&nbsp;read_prep_p.2.fastq</p>
 <p>&nbsp;&nbsp;read_prep_p.1.fastq</p>
 
-<p>Two centrifuge result files for paired and unpaired reads</p>
+- <p>Two centrifuge result files for paired and unpaired reads</p>
 <p>&nbsp;&nbsp;read_prep_centrifuge_P</p>
 <p>&nbsp;&nbsp;read_prep_centrifuge_UP</p>
 
 ## 2. Short reads classification
-###   Input files: cleaned reads and centrifuge results from prep step: [input for short-seqs](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
+###  Input files: cleaned reads and centrifuge results from prep step: [input for short-seqs](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
 
-- **2 paired fastq files**
-- **1 unpaired fastq file**
-- **centrifuge results for paired and unpaired reads**
+<p>&nbsp;&nbsp;2 paired fastq files</p>
+<p>&nbsp;&nbsp;1 unpaired fastq file</p>
+<p>&nbsp;&nbsp;centrifuge results for paired and unpaired reads</p>
 
-<br>
-###   Output files:
+
+### Output files:
 
 Directory Name: TempEukfinder/Classified_contigs 
 [short_seqs output](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/TempEukfinder/)
