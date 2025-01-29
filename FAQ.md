@@ -30,9 +30,12 @@ Eukfinder FAQ
 =============
 
 Q: What file formats are supported?
+
 A: FASTQ for short reads, FASTA for contigs/long reads.
 
+
 Q: Can I run the binning workflow automatically?
+
 A: No, the binning workflow is currently a manual process requiring additional tools like MyCC.
 
 
@@ -41,6 +44,7 @@ A: No, the binning workflow is currently a manual process requiring additional t
 Building Databases
 ==================
 Q: What databases are required for Eukfinder?
+
 A: Eukfinder uses Centrifuge (DB1) and PLAST (DB2) databases. Refer to the Database Setup section for details.
 
 
