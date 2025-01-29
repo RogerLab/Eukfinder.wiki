@@ -49,8 +49,9 @@ Up to five fasta files containing bacterial, archeal, eukaryotic, viral, and euk
 ###   Input files: 
 You can input either long read, a fastq file, or assembled contigs, a fasta file. Here we use a long read fastq file as example.
 
-long read fastq file [long reads](https://perun.biochem.dal.ca/Eukfinder/test_files/long_reads_dataset/)
-   longreads.fastq <br>
+long read fastq file example:
+[longreads.fastq](https://perun.biochem.dal.ca/Eukfinder/test_files/long_reads_dataset/)
+ 
    
 ###   [Output files](https://perun.biochem.dal.ca/Eukfinder/test_files/long_reads_workflow/longread_classification_results/TempEukfinder/)
 
