@@ -15,18 +15,34 @@ _Updated: 01/25/2025 (page in progress)_
 1. [**Installation FAQ**](#installation FAQ)
 2. [**Downloads FAQ**](#downloads FAQ)
 3. [**Eukfinder FAQ**](#eukfinder_FAQ)
-    * [build_db]
-4. [**Output FAQ**]
+4. [**Building Databases**](#building databases)
+4. [**Output FAQ**](#output FAQ)
 
-# Installation FAQ
-# Downloads FAQ
+Installation FAQ
+================
 
 
-Q: What databases are required for Eukfinder?
-A: Eukfinder uses Centrifuge (DB1) and PLAST (DB2) databases. Refer to the Database Setup section for details.
+Downloads FAQ
+=============
+
+
+Eukfinder FAQ
+=============
+
+Q: What file formats are supported?
+A: FASTQ for short reads, FASTA for contigs/long reads.
 
 Q: Can I run the binning workflow automatically?
 A: No, the binning workflow is currently a manual process requiring additional tools like MyCC.
 
-Q: What file formats are supported?
-A: FASTQ for short reads, FASTA for contigs/long reads.
+
+
+
+Building Databases
+==================
+Q: What databases are required for Eukfinder?
+A: Eukfinder uses Centrifuge (DB1) and PLAST (DB2) databases. Refer to the Database Setup section for details.
+
+
+Output FAQ
+==========
