@@ -7,7 +7,7 @@ Welcome to the Eukfinder Wiki Page.
    - [Run-Eukfinder-for-Illumina-short-reads](https://github.com/RogerLab/Eukfinder/wiki/Run-Eukfinder-for-Illumina-short-reads)
    - [Run-Eukfinder-for-Long-reads-or-MAGs](https://github.com/RogerLab/Eukfinder/wiki/Run-Eukfinder-for-Long-reads-or-MAGs)
    - [Test-files](https://github.com/RogerLab/Eukfinder/wiki/Test-files)
-3. [FAQ](https://github.com/dzhao2019/Eukfinder-Test/wiki/FAQ)
+3. [FAQ](https://github.com/RogerLab/Eukfinder/wiki/FAQ)
 4. [Related tools](https://github.com/dzhao2019/Eukfinder-Test/wiki/Related-tools)
 
 # PUBLICATIONS
