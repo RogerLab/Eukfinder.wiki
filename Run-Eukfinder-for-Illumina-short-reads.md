@@ -17,13 +17,13 @@
 
 ### Required arguments
 <p>&nbsp; Description</p>
-<p>&nbsp; --r1 R1, --reads-r1 R1&nbsp; &nbsp; &nbsp; &nbsp;left reads</p>
-<p>&nbsp; --r2 R2, --reads-r2 R2&nbsp; &nbsp; &nbsp; &nbsp;right reads</p>
-<p>&nbsp; --un UN, --un-pair-reads UN&nbsp; &nbsp; &nbsp; &nbsp;orphan reads</p>
-<p>&nbsp; -o OUT_NAME, --out_name OUT_NAME&nbsp; &nbsp; &nbsp; &nbsp;out name</p>
-<p>&nbsp; -n NUMBER_OF_THREADS, --number-of-threads NUMBER_OF_THREADS&nbsp; &nbsp; &nbsp; &nbsp;Number of threads</p>
-<p>&nbsp; -z NUMBER_OF_CHUNKS, --number-of-chunks NUMBER_OF_CHUNKS&nbsp; &nbsp; &nbsp; &nbsp;Number of chunks to split a file</p>
-<p>&nbsp; -t TAXONOMY_UPDATE, --taxonomy-update TAXONOMY_UPDATE&nbsp; &nbsp; &nbsp; &nbsp;Set to True the first time the program is used.&nbsp;Otherwise set to False</p>
+<p>&nbsp; --r1, --reads-r1 &nbsp; &nbsp; &nbsp; R1 &nbsp; &nbsp; &nbsp; left reads</p>
+<p>&nbsp; --r2, --reads-r2 &nbsp; &nbsp; &nbsp; R2 &nbsp; &nbsp; &nbsp; right reads</p>
+<p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; &nbsp; &nbsp; orphan reads</p>
+<p>&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; &nbsp; &nbsp; output directory for results</p>
+<p>&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; &nbsp; &nbsp; Number of threads</p>
+<p>&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; &nbsp; &nbsp; Number of chunks to split a file</p>
+<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; &nbsp; &nbsp; Set to True the first time the program is run. &nbsp; Otherwise set to False.</p>
 <p>&nbsp; -p PLAST_DATABASE, --plast-database PLAST_DATABASE&nbsp; &nbsp; &nbsp; &nbsp;path to plast database</p>
 <p>&nbsp; -m PLAST_ID_MAP, --plast-id-map PLAST_ID_MAP&nbsp; &nbsp; &nbsp; &nbsp;path to taxonomy map for plast database</p>
 <p>&nbsp; -a ACC2TAX_DATABASE, --acc2tax-database ACC2TAX_DATABASE&nbsp; &nbsp; &nbsp; &nbsp;path to acc2tax database</p>
