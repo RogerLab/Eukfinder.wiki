@@ -10,10 +10,10 @@
 
 
 ### optional arguments
-<p>&nbsp; -h, --help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; show this help message and exit</p>
-<p>&nbsp; -p2 ANCILLARY_PLAST_DATABASE, --ancillary-plast-database ANCILLARY_PLAST_DATABASE&nbsp; &nbsp; &nbsp; &nbsp;path to plast database</p>
-<p>&nbsp; -m2 ANCILLARY_PLAST_ID_MAP, --ancillary-plast-id-map ANCILLARY_PLAST_ID_MAP&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;path to taxonomy map for plast database</p>
-<p>&nbsp; --force-pdb FORCE_PDB, --force_plast_database FORCE_PDB&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;impose the declared plast_database</p><p></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp; -h, --help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; shows the usage and list of parameters and exit</p>
+<p>&nbsp; -p2, --ancillary-plast-database &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ANCILLARY_PLAST_DATABASE &nbsp; &nbsp; &nbsp; &nbsp; path to plast database</p>
+<p>&nbsp; -m2, --ancillary-plast-id-map &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ANCILLARY_PLAST_ID_MAP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path to taxonomy map for plast database</p>
+<p>&nbsp; --force-pdb, --force_plast_database &nbsp; &nbsp; &nbsp;  FORCE_PDB &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;use declared plast_database</p><p></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
 
 ### Required arguments
 <p>&nbsp; Description</p>
