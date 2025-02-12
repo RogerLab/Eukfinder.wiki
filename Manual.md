@@ -103,17 +103,10 @@ Standard Eukfinder Database
 
 
 
-Classification
-==============
+Using Eukfinder to classify short reads
+==============================
 
-**eukfinder read_prep**
-
-Run Trimmomatic to remove low-quality reads, and adaptors
-
-Run Bowtie2 to remove host reads
-
-Run Centrifuge for the first round of classification
-
+ **eukfinder read_prep**
 
     eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
                                --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize
