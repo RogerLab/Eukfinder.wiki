@@ -23,8 +23,8 @@
 <p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; orphan reads</p>
 <p>&nbsp;&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
 <p>&nbsp;&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
-<p>&nbsp;&nbsp; -z, --number-of-chunks  &nbsp; NUMBER_OF_CHUNKS &nbsp; Defines the number of files each of your input files are split into for processing with PLAST</p>
-<p>&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; This needs to be set to True the first time you run otherwise it can be set to False.</p>
+<p>&nbsp;&nbsp; -z, --number-of-chunks &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of files each input files is split into for processing with PLAST</p>
+<p>&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time you run otherwise set to False.</p>
 <p>&nbsp;&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to downloaded (or created) PLAST database</p>
 <p>&nbsp;&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to downloaded (or created) PLAST database taxonomy map</p>
 <p>&nbsp;&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to the downloaded acc2tax database</p>
