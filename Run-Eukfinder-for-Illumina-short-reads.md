@@ -41,4 +41,10 @@
 
      conda activate Eukfinder
 
-     Eukfinder short_seqs --r1 "/path/to/R1.fastq" --r2 "/path/to/R2.fastq" --un "/path/to/UN.fastq" -o output_directory -n 10 -z 10 -t T -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" --cdb "/path/to/Centrifuge_database" -e 0.01 --pid 60 --cov 30 --max_m 100 --mhlen 50 --pclass "/path/to/centrifuge_paired_results" --uclass "/path/to/centrifuge_unpaired_results"
+     Eukfinder short_seqs --r1 "/path/to/R1.fastq" --r2 "/path/to/R2.fastq" --un "/path/to/UN.fastq" \
+                          -o output_directory -n 10 -z 10 -t T --max_m 100 \
+                          -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" -e 0.01 --pid 60 --cov 30  \
+                          -a "/path/to/acc2tax_database" \
+                          --cdb "/path/to/Centrifuge_database" --mhlen 50 \
+                          --pclass "/path/to/centrifuge_paired_results_file" --uclass "/path/to/centrifuge_unpaired_results_file" 
+                          
