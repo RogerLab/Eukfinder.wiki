@@ -10,25 +10,26 @@
 
 
 ### optional arguments
-<p>&nbsp; -h, --help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; shows the usage and list of parameters and exit</p>
+<p>&nbsp; -h, --help &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; shows the usage and list of parameters and exit</p>
 <p>&nbsp; -p2, --ancillary-plast-database &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ANCILLARY_PLAST_DATABASE &nbsp; &nbsp; &nbsp; &nbsp; path to plast database</p>
 <p>&nbsp; -m2, --ancillary-plast-id-map &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ANCILLARY_PLAST_ID_MAP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path to taxonomy map for plast database</p>
-<p>&nbsp; --force-pdb, --force_plast_database &nbsp; &nbsp; &nbsp;  FORCE_PDB &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;use declared plast_database</p><p></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp; --force-pdb, --force_plast_database &nbsp; &nbsp; &nbsp;  FORCE_PDB &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;use declared plast_database</p>
+<p>&nbsp; -k  &nbsp; metaspade K-mer values, default values are: 21,33,55 but can be changed using this option </p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
 
 ### Required arguments
 <p>&nbsp; Description</p>
 <p>&nbsp; --r1, --reads-r1 &nbsp; &nbsp; &nbsp; R1 &nbsp; left reads</p>
 <p>&nbsp; --r2, --reads-r2 &nbsp; &nbsp; &nbsp; R2 &nbsp; right reads</p>
 <p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; orphan reads</p>
-<p>&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
-<p>&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
-<p>&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split a file</p>
-<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run, otherwise set to False.</p>
-<p>&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to plast database</p>
-<p>&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to taxonomy map for plast database</p>
-<p>&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to acc2tax database</p>
+<p>&nbsp;&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
+<p>&nbsp;&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
+<p>&nbsp;&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split a file</p>
+<p>&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run, otherwise set to False.</p>
+<p>&nbsp;&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to plast database</p>
+<p>&nbsp;&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to taxonomy map for plast database</p>
+<p>&nbsp;&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to acc2tax database</p>
 <p>&nbsp; --cdb, --centrifuge-database  &nbsp; &nbsp; &nbsp; CDB &nbsp; path to centrifuge database</p>
-<p>&nbsp; -e, --e-value  &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; threshold for plast searches</p>
+<p>&nbsp;&nbsp; -e, --e-value  &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; threshold for plast searches</p>
 <p>&nbsp; --pid, --percent_id  &nbsp; &nbsp; &nbsp; PID &nbsp; percentage identity for plast searches</p>
 <p>&nbsp; --cov, --coverage  &nbsp; &nbsp; &nbsp; COV &nbsp; percentage coverage for plast searches</p>
 <p>&nbsp; --max_m, --max_memory  &nbsp; &nbsp; &nbsp; MAX_M &nbsp; Maximum memomry allocated to carry out an assembly</p>
@@ -36,34 +37,8 @@
 <p>&nbsp; --pclass, --p-reads-class  &nbsp; &nbsp; &nbsp; PCLASS &nbsp; Classification for pair end reads</p>
 <p>&nbsp; --uclass, --u-reads-class  &nbsp; &nbsp; &nbsp; UCLASS &nbsp; Classification for un-pair end reads</p>
 
-## Example
+## Example command to run Eukfinder_short
 
-R1="/path/to/your/R.1.fastq"
+     conda activate Eukfinder
 
-R2="/path/to/your/R.2.fastq"
-
-host_genome="/path/to/your/host_genome.fasta"
-
-centrifuge="/path/to/your/Centrifuge_DB/Centrifuge_DB"  # base name without .1.cf, etc.
-
-adapters="/path/to/adapter_file"
-
-conda activate eukfinder
-
-eukfinder read_prep \
-&nbsp;&nbsp;&nbsp;&nbsp; --r1 "$R1" \
-&nbsp;&nbsp;&nbsp;&nbsp;     --r2 "$R2" \
-&nbsp;&nbsp;&nbsp;&nbsp;     -n 20 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --hcrop 5 \
-&nbsp;&nbsp;&nbsp;&nbsp;     -l 10 \
-&nbsp;&nbsp;&nbsp;&nbsp;     -t 7 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --wsize 40 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --qscore 25 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --mlen 30 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --mhlen 30 \
-&nbsp;&nbsp;&nbsp;&nbsp;     --hg "$host_genome" \
-&nbsp;&nbsp;&nbsp;&nbsp;     -o "$output_dir" \
-&nbsp;&nbsp;&nbsp;&nbsp;     --cdb "$centrifuge" \
-&nbsp;&nbsp;&nbsp;&nbsp;     -i "$adapters"
-
-conda deactivate
+     Eukfinder short_seqs --r1 "/path/to/R1.fastq" --r2 "/path/to/R2.fastq" --un "/path/to/UN.fastq" -o output_directory -n 10 -z 10 -t T -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" --cdb "/path/to/Centrifute_database" -e 0.01 --pid 60 --cov 30 --max_m 100 --mhlen 50 --pclass "/path/to/centrifuge_paired_results" --uclass "/path/to/centrifuge_unpaired_results"
