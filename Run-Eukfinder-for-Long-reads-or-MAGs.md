@@ -9,18 +9,18 @@
 
 ### Required arguments:
 <p>&nbsp; Description</p>
-<p>&nbsp;&nbsp; -l, --long-seqs LONG_SEQS&nbsp; &nbsp; &nbsp;long sequences file</p>
-<p>&nbsp;&nbsp; -o, --out_name OUT_NAME&nbsp; &nbsp; &nbsp;out name</p>
-<p>&nbsp; --mhlen, --min-hit-length MHLEN&nbsp; &nbsp; &nbsp;minimum hit length</p>
-<p>&nbsp; --cdb, --centrifuge-database CDB&nbsp; &nbsp; &nbsp;path to centrifuge database</p>
-<p>&nbsp;&nbsp; -n, --number-of-threads NUMBER_OF_THREADS&nbsp; &nbsp; &nbsp;Number of threads</p>
-<p>&nbsp;&nbsp; -z, --number-of-chunks NUMBER_OF_CHUNKS&nbsp; &nbsp; Number of chunks to split a file&nbsp;</p>
-<p>&nbsp;&nbsp; -t, --taxonomy-update TAXONOMY_UPDATE&nbsp; &nbsp; &nbsp;Set to True the first time the program is used. Otherwise set to False</p><p>&nbsp;&nbsp; -p, --plast-database PLAST_DATABASE&nbsp; &nbsp; &nbsp;path to plast database</p>
-<p>&nbsp;&nbsp; -m, --plast-id-map PLAST_ID_MAP&nbsp; &nbsp; &nbsp;path to taxonomy map for plast database</p>
-<p>&nbsp;&nbsp; -a, --acc2tax-database ACC2TAX_DATABASE&nbsp; &nbsp; path to acc2tax database&nbsp;</p>
-<p>&nbsp;&nbsp; -e, --e-value E_VALUE&nbsp; &nbsp; &nbsp;threshold for plast searches</p>
-<p>&nbsp; --pid, --percent_id PID&nbsp; &nbsp; &nbsp;percentage identity for plast searches</p>
-<p>&nbsp; --cov, --coverage COV&nbsp; &nbsp; &nbsp;percentage coverage for plast searches</p>
+<p>&nbsp;&nbsp; -l, --long-seqs &nbsp; &nbsp; &nbsp; LONG_SEQS &nbsp; file containing input sequences (assembled contigs or long read sequencing data)</p>
+<p>&nbsp;&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
+<p>&nbsp; --mhlen, --min-hit-length &nbsp; &nbsp; &nbsp; MHLEN &nbsp; minimum hit length for Centrifuge searches </p>
+<p>&nbsp; --cdb, --centrifuge-database &nbsp; &nbsp; &nbsp; CDB &nbsp; path to downloaded (or created) Centrifuge database</p>
+<p>&nbsp;&nbsp; -n, --number-of-threads &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; number of threads</p>
+<p>&nbsp;&nbsp; -z, --number-of-chunks &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; number of chunks each input files is split into for processing with PLAST</p>
+<p>&nbsp;&nbsp; -t, --taxonomy-update &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp;set to True the first time you run otherwise set to False</p><p>&nbsp;&nbsp; -p, --plast-database PLAST_DATABASE &nbsp; path to downloaded (or created) PLAST database</p>
+<p>&nbsp;&nbsp; -m, --plast-id-map &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to downloaded (or created) PLAST database taxonomy map</p>
+<p>&nbsp;&nbsp; -a, --acc2tax-database &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to the downloaded acc2tax database </p>
+<p>&nbsp;&nbsp; -e, --e-value &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; e-value threshold for PLAST searches</p>
+<p>&nbsp; --pid, --percent_id &nbsp; &nbsp; &nbsp; PID &nbsp; percent identity to be used for PLAST searches</p>
+<p>&nbsp; --cov, --coverage &nbsp; &nbsp; &nbsp; COV &nbsp; percent coverage to be used for PLAST searches</p>
 
 ## shell example
 `#!/bin/bash`
