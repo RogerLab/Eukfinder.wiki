@@ -55,3 +55,5 @@ Required arguments:
                           -i "/path/to/adaptor_file" --hg "/path/to/host_genome_file" \
                           -o "/path/to/Eukfinder_output" --cdb  "/path/to/Centrifuge_database" --mhlen 40
 
+
+## Expected output from Eukfinder_prep
