@@ -5,7 +5,7 @@ Table of Contents
 3. [Installation](#installation) 
 4. [Eukfinder Database Structure](#eukfinder-databases)
 5. [Standard Eukfinder Database](#standard-eukfinder-database)
-6. [Using Eukfinder to classify reads](#classification)
+6. [Using Eukfinder to classify reads](#using-eukfinder-to-classify-reads)
 7. [Output Formats](#output-formats)
 8. [Custom Databases](#custom-databases)
 9. [Masking Low-Complexity Sequences](#masking-of-low-complexity-sequences)
