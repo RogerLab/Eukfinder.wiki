@@ -23,19 +23,19 @@
 <p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; orphan reads</p>
 <p>&nbsp;&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
 <p>&nbsp;&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
-<p>&nbsp;&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split a file</p>
-<p>&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run, otherwise set to False.</p>
-<p>&nbsp;&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to plast database</p>
-<p>&nbsp;&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to taxonomy map for plast database</p>
-<p>&nbsp;&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to acc2tax database</p>
-<p>&nbsp; --cdb, --centrifuge-database  &nbsp; &nbsp; &nbsp; CDB &nbsp; path to centrifuge database</p>
-<p>&nbsp;&nbsp; -e, --e-value  &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; threshold for plast searches</p>
-<p>&nbsp; --pid, --percent_id  &nbsp; &nbsp; &nbsp; PID &nbsp; percentage identity for plast searches</p>
-<p>&nbsp; --cov, --coverage  &nbsp; &nbsp; &nbsp; COV &nbsp; percentage coverage for plast searches</p>
-<p>&nbsp; --max_m, --max_memory  &nbsp; &nbsp; &nbsp; MAX_M &nbsp; Maximum memomry allocated to carry out an assembly</p>
-<p>&nbsp; --mhlen, --min-hit-length  &nbsp; &nbsp; &nbsp; MHLEN &nbsp; Maximum memomry allocated to carry out an assembly</p>
-<p>&nbsp; --pclass, --p-reads-class  &nbsp; &nbsp; &nbsp; PCLASS &nbsp; Classification for pair end reads</p>
-<p>&nbsp; --uclass, --u-reads-class  &nbsp; &nbsp; &nbsp; UCLASS &nbsp; Classification for un-pair end reads</p>
+<p>&nbsp;&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split your file into for processing</p>
+<p>&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; This needs to be set to True the first time you run otherwise it can be set to False.</p>
+<p>&nbsp;&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to downloaded (or created) PLAST database</p>
+<p>&nbsp;&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to downloaded (or created) PLAST database taxonomy map</p>
+<p>&nbsp;&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to the downloaded acc2tax database</p>
+<p>&nbsp; --cdb, --centrifuge-database  &nbsp; &nbsp; &nbsp; CDB &nbsp; path to downloaded (or created) Centrifuge database</p>
+<p>&nbsp;&nbsp; -e, --e-value  &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; e-value threshold for PLAST searches</p>
+<p>&nbsp; --pid, --percent_id  &nbsp; &nbsp; &nbsp; PID &nbsp; percent identity to be used for PLAST searches</p>
+<p>&nbsp; --cov, --coverage  &nbsp; &nbsp; &nbsp; COV &nbsp; percent coverage to be used for PLAST searches</p>
+<p>&nbsp; --mhlen, --min-hit-length  &nbsp; &nbsp; &nbsp; MHLEN &nbsp; Minimum length for hits to </p>
+<p>&nbsp; --pclass, --p-reads-class  &nbsp; &nbsp; &nbsp; PCLASS &nbsp; File name for classification results of paired reads</p>
+<p>&nbsp; --uclass, --u-reads-class  &nbsp; &nbsp; &nbsp; UCLASS &nbsp; File name for for classification results of un-paired reads</p>
+<p>&nbsp; --max_m, --max_memory  &nbsp; &nbsp; &nbsp; MAX_M &nbsp; Maximum allocated memory for metaSpade assembly</p>
 
 ## Example command to run Eukfinder_short
 
