@@ -17,24 +17,24 @@
 
 ### Required arguments
 <p>&nbsp; Description</p>
-<p>&nbsp; --r1, --reads-r1 &nbsp; &nbsp; &nbsp; R1 &nbsp; &nbsp; &nbsp; left reads</p>
-<p>&nbsp; --r2, --reads-r2 &nbsp; &nbsp; &nbsp; R2 &nbsp; &nbsp; &nbsp; right reads</p>
-<p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; &nbsp; &nbsp; orphan reads</p>
-<p>&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; &nbsp; &nbsp; output directory for results</p>
-<p>&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; &nbsp; &nbsp; Number of threads</p>
-<p>&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; &nbsp; &nbsp; Number of chunks to split a file</p>
-<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; &nbsp; &nbsp; Set to True the first time the program is run. &nbsp; Otherwise set to False.</p>
-<p>&nbsp; -p PLAST_DATABASE, --plast-database PLAST_DATABASE&nbsp; &nbsp; &nbsp; &nbsp;path to plast database</p>
-<p>&nbsp; -m PLAST_ID_MAP, --plast-id-map PLAST_ID_MAP&nbsp; &nbsp; &nbsp; &nbsp;path to taxonomy map for plast database</p>
-<p>&nbsp; -a ACC2TAX_DATABASE, --acc2tax-database ACC2TAX_DATABASE&nbsp; &nbsp; &nbsp; &nbsp;path to acc2tax database</p>
-<p>&nbsp; --cdb CDB, --centrifuge-database CDB&nbsp; &nbsp; &nbsp; &nbsp;path to centrifuge database</p>
-<p>&nbsp; -e E_VALUE, --e-value E_VALUE&nbsp; &nbsp; &nbsp; &nbsp;threshold for plast searches</p>
-<p>&nbsp; --pid PID, --percent_id PID&nbsp; &nbsp; &nbsp; &nbsp;percentage identity for plast searches</p>
-<p>&nbsp; --cov COV, --coverage COV&nbsp; &nbsp; &nbsp; &nbsp;percentage coverage for plast searches</p>
-<p>&nbsp; --max_m MAX_M, --max_memory MAX_M&nbsp; &nbsp; &nbsp; &nbsp;Maximum memomry allocated to carry out an assembly</p>
-<p>&nbsp; --mhlen MHLEN, --min-hit-length MHLEN&nbsp; &nbsp; &nbsp; &nbsp;Maximum memomry allocated to carry out an assembly</p>
-<p>&nbsp; --pclass PCLASS, --p-reads-class PCLASS&nbsp; &nbsp; &nbsp; &nbsp;Classification for pair end reads</p>
-<p>&nbsp; --uclass UCLASS, --u-reads-class UCLASS&nbsp; &nbsp; &nbsp; &nbsp;Classification for un-pair end reads</p>
+<p>&nbsp; --r1, --reads-r1 &nbsp; &nbsp; &nbsp; R1 &nbsp; left reads</p>
+<p>&nbsp; --r2, --reads-r2 &nbsp; &nbsp; &nbsp; R2 &nbsp; right reads</p>
+<p>&nbsp; --un, --un-pair-reads &nbsp; &nbsp; &nbsp; UN &nbsp; orphan reads</p>
+<p>&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
+<p>&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
+<p>&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split a file</p>
+<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run. &nbsp; Otherwise set to False.</p>
+<p>&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to plast database</p>
+<p>&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to taxonomy map for plast database</p>
+<p>&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to acc2tax database</p>
+<p>&nbsp; --cdb, --centrifuge-database  &nbsp; &nbsp; &nbsp; CDB &nbsp; path to centrifuge database</p>
+<p>&nbsp; -e, --e-value  &nbsp; &nbsp; &nbsp; E_VALUE &nbsp; threshold for plast searches</p>
+<p>&nbsp; --pid, --percent_id  &nbsp; &nbsp; &nbsp; PID &nbsp; percentage identity for plast searches</p>
+<p>&nbsp; --cov, --coverage  &nbsp; &nbsp; &nbsp; COV &nbsp; percentage coverage for plast searches</p>
+<p>&nbsp; --max_m, --max_memory  &nbsp; &nbsp; &nbsp; MAX_M &nbsp; Maximum memomry allocated to carry out an assembly</p>
+<p>&nbsp; --mhlen, --min-hit-length  &nbsp; &nbsp; &nbsp; MHLEN &nbsp; Maximum memomry allocated to carry out an assembly</p>
+<p>&nbsp; --pclass, --p-reads-class  &nbsp; &nbsp; &nbsp; PCLASS &nbsp; Classification for pair end reads</p>
+<p>&nbsp; --uclass, --u-reads-class  &nbsp; &nbsp; &nbsp; UCLASS &nbsp; Classification for un-pair end reads</p>
 
 ## Example
 
