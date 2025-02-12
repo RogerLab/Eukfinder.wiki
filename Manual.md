@@ -103,7 +103,7 @@ Standard Eukfinder Database
 
 
 
-Using Eukfinder to classify short reads
+Using Eukfinder to classify reads
 ==============================
 
  **eukfinder read_prep**
