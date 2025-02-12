@@ -26,5 +26,7 @@
 
      conda activate Eukfinder
 
-     python eukfinder.py long_seqs -l "/path/to/seq_data" -o output_directory -n 48 -z 6 -t False -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" -a "/path/to/acc2tax" -e 0.01 --pid 60 --cov 30 --mhlen 100 --cdb "/path/to/Centrifuge_database"
+     python eukfinder.py long_seqs -l "/path/to/seq_data" -o output_directory -n 48 -z 6 -t False \
+                                   -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" -e 0.01 --pid 60 --cov 30 \
+                                   -a "/path/to/acc2tax" --cdb "/path/to/Centrifuge_database" --mhlen 100 
 
