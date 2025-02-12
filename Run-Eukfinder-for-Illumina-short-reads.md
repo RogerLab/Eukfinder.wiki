@@ -23,7 +23,7 @@
 <p>&nbsp; -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results</p>
 <p>&nbsp; -n, --number-of-threads  &nbsp; &nbsp; &nbsp; NUMBER_OF_THREADS &nbsp; Number of threads</p>
 <p>&nbsp; -z, --number-of-chunks  &nbsp; &nbsp; &nbsp; NUMBER_OF_CHUNKS &nbsp; Number of chunks to split a file</p>
-<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run. &nbsp; Otherwise set to False.</p>
+<p>&nbsp; -t, --taxonomy-update  &nbsp; &nbsp; &nbsp; TAXONOMY_UPDATE &nbsp; Set to True the first time the program is run, otherwise set to False.</p>
 <p>&nbsp; -p, --plast-database  &nbsp; &nbsp; &nbsp; PLAST_DATABASE &nbsp; path to plast database</p>
 <p>&nbsp; -m, --plast-id-map  &nbsp; &nbsp; &nbsp; PLAST_ID_MAP &nbsp; path to taxonomy map for plast database</p>
 <p>&nbsp; -a, --acc2tax-database  &nbsp; &nbsp; &nbsp; ACC2TAX_DATABASE &nbsp; path to acc2tax database</p>
