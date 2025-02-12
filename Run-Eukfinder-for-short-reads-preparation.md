@@ -48,29 +48,10 @@ Required arguments:
 
 ## Example command to run Eukfinder_prep
 
-`#!/bin/bash`
+     conda activate Eukfinder
 
-`#$ -S /bin/bash`
-
-`. /etc/profile`
-
-`#$ -cwd`
-
-`#$ -pe threaded 20`
-
-`cd $PWD`
-
-`# Read preparation`
-
-`R1=Illumina_1.fastq`
-
-`R2=Illumina_2.fastq`
-
-`host=GCF_000001405.39_GRCh38.p13_genomic.fna`
-
-`CentrifugeDB=Centrifuge_NewDB_Sept2020/`
-
-`Adapter=TrueSeq2_NexteraSE-PE.fa`
-
-`python3 eukfinder.py read_prep --r1 $R1 --r2 $R2 -n 20 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40 --hg $host -o Eukfinder_output --cdb $CentrifugeDB -i$Adapter  --mhlen 40`
+     Eukfinder read_prep  --r1 "/path/to/R1.fastq" --r2 "/path/to/R2.fastq"  \
+                          -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
+                          -i "/path/to/adaptor_file" --hg "/path/to/host_genome_file" \
+                          -o "/path/to/Eukfinder_output" --cdb  "/path/to/Centrifuge_database" --mhlen 40
 
