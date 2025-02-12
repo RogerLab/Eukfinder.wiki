@@ -13,39 +13,40 @@ optional arguments:
 
   -h, --help            show this help message and exit
 
+
 Required arguments:
   Description
 
-  --r1 R1, --reads-r1 R1		left reads
+  --r1, --reads-r1 &nbsp; &nbsp; &nbsp; R1 &nbsp; left reads
 
-  --r2 R2, --reads-r2 R2		right reads
+  --r2, --reads-r2 &nbsp; &nbsp; &nbsp; R2 &nbsp; right reads
 
-  -n THREADS, --threads THREADS		 number of threads
+  -n, --threads &nbsp; &nbsp; &nbsp; THREADS &nbsp; number of threads
 
-  -i ILLUMINA_CLIP, --illumina-clip ILLUMINA_CLIP		adaptor file
+  -i, --illumina-clip &nbsp; &nbsp; &nbsp; ILLUMINA_CLIP &nbsp; location of file containing adaptor sequences
 
-  --hcrop HCROP, --head-crop HCROP		head trim
+  --hcrop, --head-crop &nbsp; &nbsp; &nbsp; HCROP &nbsp; specified number of bases to crop from the start of the read
 
-  -l LEADING_TRIM, --leading-trim LEADING_TRIM		leading trim
+  -l, --leading-trim &nbsp; &nbsp; &nbsp; LEADING_TRIM &nbsp; quality value threshold required for bases at the start of a read to be retained
 	
-  -t TRAIL_TRIM, --trail-trim TRAIL_TRIM		trail trim
+  -t, --trail-trim &nbsp; &nbsp; &nbsp; TRAIL_TRIM &nbsp; quality value threshold required for bases at the end of a read to be retained
 
-  --wsize WSIZE, --window-size WSIZE		sliding window size
+  --wsize, --window-size &nbsp; &nbsp; &nbsp; WSIZE &nbsp; number of bases to average across for accessing quality
 
-  --qscore QSCORE, --quality-score QSCORE		quality score for trimming
+  --qscore, --quality-score &nbsp; &nbsp; &nbsp; QSCORE &nbsp; quality score for trimming
 
-  --mlen MLEN, --min-length MLEN		minimum length to be kept by trimmomatic
+  --mlen, --min-length &nbsp; &nbsp; &nbsp; MLEN &nbsp; minimum length read after trimming to be kept by trimmomatic
 
-  --mhlen MHLEN, --min-hit-length MHLEN		minimum hit length by Centrifuge
+  --mhlen, --min-hit-length &nbsp; &nbsp; &nbsp; MHLEN &nbsp; minimum hit length by Centrifuge searches
 
-  --hg HG, --host-genome HG		host genome to get map out
+  --hg, --host-genome &nbsp; &nbsp; &nbsp; HG &nbsp; path to host genome sequence, used for removal of host sequences
 
-  -o OUT_NAME, --out_name OUT_NAME		out name
+  -o, --out_name &nbsp; &nbsp; &nbsp; OUT_NAME &nbsp; output directory for results
 
-  --cdb CDB, --centrifuge-database CDB		path to centrifuge database
+  --cdb, --centrifuge-database &nbsp; &nbsp; &nbsp; CDB &nbsp; path to downloaded (or created) Centrifuge database
 
 
-## shell example
+## Example command to run Eukfinder_prep
 
 `#!/bin/bash`
 
