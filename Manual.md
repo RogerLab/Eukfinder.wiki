@@ -85,7 +85,7 @@ Download or Build Eukfinder Databases
 eukfinder download_db
 ```
 
-Alternatively, users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
+Alternatively, users can flexibly customize the reference data and build their own databases.
 
 Using Eukfinder to classify reads
 ==============================
