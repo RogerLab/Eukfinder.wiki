@@ -59,23 +59,8 @@ If you don’t already have Anaconda or Miniconda installed, you can follow thes
 ```sh
 conda create -n eukfinder -c bioconda eukfinder
 ```
-
-### 2. Download or build databases
  
-  Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/)
-- Plast Database
-- Centrifuge Database
-- acc2tax Database 
-- Human Genome for read decontamination
-- Read Adapters for Illumina sequencing
-
-```shell
-./download_db.sh
-```
-
- Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
- 
-### 3. (!) Activate eukfinder environment before running the command
+### 2. (!) Activate eukfinder environment before running the command
 
 **If you have Conda 4.4 or later:**
 
@@ -93,15 +78,14 @@ source activate eukfinder
 Then run Eukfinder as usual.
 
 
-Eukfinder Databases
+Download or Build Eukfinder Databases
 ==================
 
+```shell
+eukfinder download_db
+```
 
-
-Standard Eukfinder Database
-==========================
-
-
+Alternatively, users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
 
 Using Eukfinder to classify reads
 ==============================
