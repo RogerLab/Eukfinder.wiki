@@ -53,7 +53,7 @@
   - quality score for trimming
 
   --mlen, --min-length &nbsp; MLEN &nbsp; 
-  - minimum length read after trimming to be kept by trimmomatic
+  - minimum length of read after trimming to be kept by trimmomatic
 
   --mhlen, --min-hit-length &nbsp;  MHLEN &nbsp; 
   - minimum hit length by Centrifuge searches
@@ -86,7 +86,7 @@
      Eukfinder read_prep  --r1 "R1.fastq" --r2 "R2.fastq"  \
                           -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
                           -i "adaptor_file" --hg "host_genome_file" \
-                          -o "output_prefix" --cdb  "/path/to/Centrifuge_database" --mhlen 40
+                          -o "output_prefix" --cdb  "/path/to/Centrifuge_database" --mhlen40
 
 &nbsp; 
 
@@ -117,12 +117,9 @@ files needed as input for Eukfinder short_seqs
 
 
 ## Usage
-     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n
-                                 NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t
-                                 TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
-                                 [-p2 ANCILLARY_PLAST_DATABASE]
-                                 [-m2 ANCILLARY_PLAST_ID_MAP]
-                                 [--force-pdb FORCE_PDB] --cdb CDB
+     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n NUMBER_OF_THREADS
+                                  -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE 
+                                 -p PLAST_DATABASE -m PLAST_ID_MAP --cdb CDB
                                  -e E_VALUE --pid PID --cov COV --max_m MAX_M
                                  --mhlen MHLEN --pclass PCLASS --uclass UCLASS
 
@@ -137,13 +134,13 @@ files needed as input for Eukfinder short_seqs
 **Description**
 
 &nbsp; --r1, --reads-r1 &nbsp; R1 &nbsp; </p>
-- left fastq file from Eukfinder read_prep (P1_prefix??) </p>
+- left fastq file from Eukfinder read_prep (output_prefix_p.1.fastq from read_prep) </p>
 
 &nbsp; --r2, --reads-r2 &nbsp; R2 &nbsp; 
-- right fastq file from Eukfinder read_prep (P2_prefix??)</p>
+- right fastq file from Eukfinder read_prep (output_prefix_p.2.fastq from read_prep)</p>
 
 &nbsp; --un, --un-pair-reads &nbsp; UN &nbsp; 
-- unpaired fastq file from Eukfinder read_prep (Up_prefix??) </p>
+- unpaired fastq file from Eukfinder read_prep (output_prefix_un.fastq from read_prep) </p>
 
 &nbsp;&nbsp; -o, --out_name &nbsp; OUT_NAME &nbsp; 
 - prefix for output results</p>
@@ -179,10 +176,10 @@ files needed as input for Eukfinder short_seqs
 - minimum hit length for Centrifuge searches </p>
 
 &nbsp; --pclass, --p-reads-class  &nbsp;  PCLASS &nbsp; 
-- file name for classification results of paired reads from Eukfinder read_prep<p>
+- file name for classification results of paired reads from Eukfinder read_prep (output_prefix_centrifuge_P)<p>
 
 &nbsp; --uclass, --u-reads-class  &nbsp; UCLASS &nbsp; 
-- file name for for classification results of un-paired reads from Eukfinder read_prep</p>
+- file name for for classification results of un-paired reads from Eukfinder read_prep (output_prefix_centrifuge_UP)</p>
 
 &nbsp; --max_m, --max_memory  &nbsp; MAX_M &nbsp; 
 - maximum allocated memory for metaSPAde assembly</p>
@@ -196,16 +193,6 @@ files needed as input for Eukfinder short_seqs
 
 &nbsp; -h, --help &nbsp;
 - shows the usage and list of parameters and exit</p>
-
-&nbsp; -p2, --ancillary-plast-database  &nbsp; ANCILLARY_PLAST_DATABASE &nbsp; 
-- path to plast database</p>
-
-&nbsp; -m2, --ancillary-plast-id-map &nbsp; ANCILLARY_PLAST_ID_MAP &nbsp; 
-- path to taxonomy map for plast database</p>
-
-&nbsp; --force-pdb, --force_plast_database &nbsp; FORCE_PDB &nbsp; 
-- forces program to use declared plast_database</p>
-
 &nbsp; -k  &nbsp; 
 - metaSPAde K-mer values, default values are: 21,33,55 can be changed using this option </p><p>
 </p>
