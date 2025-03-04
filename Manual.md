@@ -94,17 +94,13 @@ Then run Eukfinder commands.
 
 &nbsp;
 
-Eukfinder Databases
+Download or Build Eukfinder Databases
 ==================
 
-Eukfinder requires two separate databases, one for Centrifuge and one for PLAST.  
-Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/) 
 
-For more spcecifics see [Download or build databases](#2.-download-or-build-databases) section above 
-&nbsp;
 
-&nbsp;
-</p>
+Standard Eukfinder Database
+==========================
 
 
 
