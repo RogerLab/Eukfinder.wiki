@@ -1,0 +1,266 @@
+# Running Eukfinder with short read Illumina data requires two steps
+### 1. **Eukfinder read_prep** to remove adapters, low quality data, and host sequences
+### 2. **Eukfinder short_seqs** to classify short reads as bacterial, eukaryote, archaea, misc or unk, assemble those sequences indentified as Eukaryote or unknown using metaSdes, and then reclassify contigs
+
+&nbsp; 
+
+  &nbsp; 
+
+
+# 1. Preparing samples using Eukfinder read_prep
+&nbsp; 
+## Usage 
+
+        Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
+                                 --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE
+                                 --qscore QSCORE --mlen MLEN --mhlen MHLEN
+                                 --hg HG -o OUT_NAME --cdb CDB
+
+
+
+&nbsp; 
+
+  
+## Required arguments:
+
+  **Description**
+
+  --r1, --reads-r1 &nbsp; R1
+  - left fastq file,  must have .fastq or .fq ending
+
+  --r2, --reads-r2 &nbsp; R2
+ - right fastq file,  must have .fastq or .fq ending
+
+  -n, --threads &nbsp;  THREADS 
+  - number of threads
+  
+  -i, --illumina-clip &nbsp; ILLUMINA_CLIP &nbsp; 
+  - location of file containing adaptor sequences
+
+  --hcrop, --head-crop &nbsp; HCROP &nbsp; 
+  - specified number of bases to crop from the start of the read
+
+  -l, --leading-trim &nbsp;  LEADING_TRIM &nbsp; 
+  - quality value threshold required for bases at the start of a read to be retained
+	
+  -t, --trail-trim &nbsp;  TRAIL_TRIM &nbsp; 
+  - quality value threshold required for bases at the end of a read to be retained
+
+  --wsize, --window-size &nbsp; WSIZE &nbsp; 
+  - number of bases to average across for accessing quality
+
+  --qscore, --quality-score &nbsp;  QSCORE &nbsp; 
+  - quality score for trimming
+
+  --mlen, --min-length &nbsp; MLEN &nbsp; 
+  - minimum length read after trimming to be kept by trimmomatic
+
+  --mhlen, --min-hit-length &nbsp;  MHLEN &nbsp; 
+  - minimum hit length by Centrifuge searches
+
+  --hg, --host-genome &nbsp;  HG &nbsp; 
+  - path to host genome sequence, used for removal of host sequences (NOTE you must specify a host genome)
+
+  -o, --out_name &nbsp;  OUT_NAME &nbsp; 
+  - prefix to be used for output files
+
+  --cdb, --centrifuge-database &nbsp; CDB &nbsp; 
+  - path to downloaded (or created) Centrifuge database
+
+&nbsp; 
+
+**optional arguments:**
+
+  -h, --help  show this help message and exit
+
+
+  &nbsp; 
+&nbsp; 
+
+  
+
+## Example command line to run Eukfinder read_prep
+
+     conda activate Eukfinder
+
+     Eukfinder read_prep  --r1 "R1.fastq" --r2 "R2.fastq"  \
+                          -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
+                          -i "adaptor_file" --hg "host_genome_file" \
+                          -o "output_prefix" --cdb  "/path/to/Centrifuge_database" --mhlen 40
+
+&nbsp; 
+
+  
+## Expected output from Eukfinder read_prep
+
+log file with run information from the script (Read_prep_date.log)
+files needed as input for Eukfinder short_seqs
+- paired and unpaired fastq files after removal of adapters, low quality and host reads 
+   - output_prefix_p.1.fastq (--r1 input Eukfinder short_seqs)
+   - output_prefix_p.2.fastq (--r2 input Eukfinder short_seqs)
+   - output_prefix_un.fastq (--un input Eukfinder short_seqs)
+- paired and unpaired centrifuge results 
+   - output_prefix_centrifuge_P (--plcass input Eukfinder short_seqs)
+   - output_prefix_centrifuge_UP (--ulcass input Eukfinder short_seqs)
+
+
+&nbsp; 
+
+  &nbsp; 
+
+  
+
+
+# 2. Running Eukfinder short_seqs
+&nbsp; 
+
+
+
+## Usage
+     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n
+                                 NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS -t
+                                 TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
+                                 [-p2 ANCILLARY_PLAST_DATABASE]
+                                 [-m2 ANCILLARY_PLAST_ID_MAP]
+                                 [--force-pdb FORCE_PDB] --cdb CDB
+                                 -e E_VALUE --pid PID --cov COV --max_m MAX_M
+                                 --mhlen MHLEN --pclass PCLASS --uclass UCLASS
+
+
+&nbsp; 
+
+  &nbsp; 
+
+  
+## Required arguments
+
+**Description**
+
+&nbsp; --r1, --reads-r1 &nbsp; R1 &nbsp; </p>
+- left fastq file from Eukfinder read_prep (P1_prefix??) </p>
+
+&nbsp; --r2, --reads-r2 &nbsp; R2 &nbsp; 
+- right fastq file from Eukfinder read_prep (P2_prefix??)</p>
+
+&nbsp; --un, --un-pair-reads &nbsp; UN &nbsp; 
+- unpaired fastq file from Eukfinder read_prep (Up_prefix??) </p>
+
+&nbsp;&nbsp; -o, --out_name &nbsp; OUT_NAME &nbsp; 
+- prefix for output results</p>
+
+&nbsp;&nbsp; -n, --number-of-threads  &nbsp; NUMBER_OF_THREADS &nbsp; 
+- number of threads</p>
+
+&nbsp;&nbsp; -z, --number-of-chunks &nbsp; NUMBER_OF_CHUNKS &nbsp; 
+- number of chunks the input files is split into for processing with PLAST</p>
+
+&nbsp;&nbsp; -t, --taxonomy-update  &nbsp; TAXONOMY_UPDATE &nbsp; 
+- set to True the first time you run otherwise set to False</p>
+
+&nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
+- path to downloaded (or created) PLAST database</p>
+
+&nbsp;&nbsp; -m, --plast-id-map  &nbsp; PLAST_ID_MAP &nbsp; 
+- path to downloaded (or created) PLAST database taxonomy map</p>
+
+&nbsp; --cdb, --centrifuge-database  &nbsp; CDB &nbsp; 
+- path to downloaded (or created) Centrifuge database</p>
+
+&nbsp;&nbsp; -e, --e-value  &nbsp; E_VALUE &nbsp; 
+- e-value threshold for PLAST searches</p>
+
+&nbsp; --pid, --percent_id  &nbsp; PID &nbsp; 
+- percent identity to be used for PLAST searches</p>
+
+&nbsp; --cov, --coverage  &nbsp; COV &nbsp; 
+- percent coverage to be used for PLAST searches</p>
+
+&nbsp; --mhlen, --min-hit-length  &nbsp; MHLEN &nbsp; 
+- minimum hit length for Centrifuge searches </p>
+
+&nbsp; --pclass, --p-reads-class  &nbsp;  PCLASS &nbsp; 
+- file name for classification results of paired reads from Eukfinder read_prep<p>
+
+&nbsp; --uclass, --u-reads-class  &nbsp; UCLASS &nbsp; 
+- file name for for classification results of un-paired reads from Eukfinder read_prep</p>
+
+&nbsp; --max_m, --max_memory  &nbsp; MAX_M &nbsp; 
+- maximum allocated memory for metaSPAde assembly</p>
+
+&nbsp; 
+
+
+  
+
+**optional arguments:** 
+
+&nbsp; -h, --help &nbsp;
+- shows the usage and list of parameters and exit</p>
+
+&nbsp; -p2, --ancillary-plast-database  &nbsp; ANCILLARY_PLAST_DATABASE &nbsp; 
+- path to plast database</p>
+
+&nbsp; -m2, --ancillary-plast-id-map &nbsp; ANCILLARY_PLAST_ID_MAP &nbsp; 
+- path to taxonomy map for plast database</p>
+
+&nbsp; --force-pdb, --force_plast_database &nbsp; FORCE_PDB &nbsp; 
+- forces program to use declared plast_database</p>
+
+&nbsp; -k  &nbsp; 
+- metaSPAde K-mer values, default values are: 21,33,55 can be changed using this option </p><p>
+</p>
+&nbsp; 
+
+  &nbsp; 
+
+  
+
+## Example command to run Eukfinder short_seqs
+
+     conda activate Eukfinder
+
+     Eukfinder short_seqs --r1 "paired_R1.fastq" --r2 "paired_R2.fastq" --un "unpaired.fastq" \
+                          -o output_prefix -n 10 -z 10 -t T --max_m 100 \
+                          -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" \
+                          -e 0.01 --pid 60 --cov 30  \
+                          --cdb "/path/to/Centrifuge_database" --mhlen 50 \
+                          --pclass "read_prep_paired_results_file" --uclass "read_prep_unpaired_results_file" 
+
+
+<p>
+ &nbsp; 
+
+  &nbsp; 
+
+
+                     
+## Expected output from Eukfinder short_seqs
+
+
+ - log file (Class_DATE.log) - details of the script running 
+ - **Eukfinder_results** folder - location of main results
+ - **Eukfinder_Temps** folder - location of intermediate results
+
+ &nbsp; 
+
+**Eukfinder_results** folder:
+- this will contain the classified assembled contigs (scf=scaffold) by classification type
+- naming format for files is: scf_output_prefix.Classification.fasta
+-  There can be up to 6 different classification files: Euk, Unk, EUnk (combined Euk and Unk), Bact, Arch, and Misc, 
+
+<p>
+ &nbsp; 
+
+**Eukfinder_Temps** folder:
+- contains folders of intermediate results 
+   - **tmps_output_prefix_DATE** - contains intermediate files from first round of classification
+   -  **Classified_reads** -  contains classification results from the first round of classification 
+   -  **output_prefix_metaspades_out** - contains metaSPAdes results 
+   -  **Centrifuge_contig_classification** - contains classification results from second round Centrifuge classification of assembled contigs
+   -  **tmps_scf_output_prefix_DATE**  contains intermediate files from second round of PLAST classification of assembled contigs
+
+
+
+
+  
+
