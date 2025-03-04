@@ -68,7 +68,7 @@ conda create -n eukfinder -c bioconda eukfinder
 - Read Adapters for Illumina sequencing
 
 ```shell
-./download_db.sh
+eukfinder download_db
 ```
 
  Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
