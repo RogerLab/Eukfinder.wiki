@@ -29,13 +29,17 @@ test host genome
 ## Output files  
 
 - <p>Two paired fastq files one unpaired fastq file</p>
+
     - read_prep_p.1.fastq</p>
+
     - read_prep_p.2.fastq</p>
  - one unpaired fastq file</p>
     - read_prep_un.fastq</p>
 
 - <p>Two centrifuge result files for paired and unpaired reads</p>
+
     - read_prep_centrifuge_P</p>
+
     - read_prep_centrifuge_UP</p>
 
  read_prep output files can also be downloaded from [prep output](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
@@ -48,13 +52,17 @@ test host genome
 - use the 5 output files from Eukfinder read_prep above
     
     - <p>Two paired fastq files one unpaired fastq file</p>
+
         - read_prep_p.1.fastq</p>
+
         - read_prep_p.2.fastq</p>
     - one unpaired fastq file</p>
         - read_prep_un.fastq</p>
 
     - <p>Two centrifuge result files for paired and unpaired reads</p>
+
         - read_prep_centrifuge_P</p>
+
         - read_prep_centrifuge_UP</p>
 
 &nbsp;
