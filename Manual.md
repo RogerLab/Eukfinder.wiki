@@ -94,21 +94,24 @@ Then run Eukfinder commands.
 
 &nbsp;
 
-Download or Build Eukfinder Databases
+Eukfinder Databases
 ==================
 
+Eukfinder requires two separate databases, one for Centrifuge and one for PLAST.  
+Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/) 
 
+For more spcecifics see [Download or build databases](#2.-download-or-build-databases) section above 
+&nbsp;
 
-Standard Eukfinder Database
-==========================
-
+&nbsp;
+</p>
 
 
 
 Using Eukfinder to classify short read data 
 ==============================
 
-**Quick start guide see [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Illumina-short-reads)  page for details of variables and how to run**
+**Quick start guide, for details on variables and how to run see [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Illumina-short-reads)  page**
 &nbsp;
 
 &nbsp;
@@ -140,7 +143,7 @@ Using Eukfinder to classify short read data
 
 Using Eukfinder to classify long read data or assembled contigs
 ==============================
-**Quick start guide see [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Long-reads-or-contigs) page for details of variables and how to run**
+**Quick start guide, for details on variables and how to run see [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Long-reads-or-contigs) page**
 &nbsp;
 
 &nbsp;
