@@ -11,8 +11,8 @@
 ## Input files
 
 paired fastq files
-- <p>&nbsp;EUnkBact_overlap.al-con.ht2.R.1.fastq </p>
-- <p>&nbsp;EUnkBact_overlap.al-con.ht2.R.2.fastq </p>
+- <p>&nbsp;test_R1.fastq </p>
+- <p>&nbsp;test_R2.fastq </p>
 test host genome 
 - <p>&nbsp;test.host.fasta </p>
 
@@ -21,7 +21,7 @@ test host genome
 
      conda activate Eukfinder
 
-     Eukfinder read_prep  --r1 EUnkBact_overlap.al-con.ht2.R.1.fastq --r2 EUnkBact_overlap.al-con.ht2.R.2.fastq  \
+     Eukfinder read_prep  --r1 test_R1.fastq --r2 test_R2.fastq  \
                           -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  --mhlen 40\
                           -o read_prep  -i "adaptor_file_location" --hg test.host.fasta 
                           
