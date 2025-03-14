@@ -14,7 +14,7 @@
         Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
                                  --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE
                                  --qscore QSCORE --mlen MLEN --mhlen MHLEN
-                                 --hg HG -o OUT_NAME --cdb CDB
+                                 --hg HG -o OUT_NAME 
 
 
 
@@ -64,14 +64,15 @@
   -o, --out_name &nbsp;  OUT_NAME &nbsp; 
   - prefix to be used for output files
 
-  --cdb, --centrifuge-database &nbsp; CDB &nbsp; 
-  - path to downloaded (or created) Centrifuge database
 
 &nbsp; 
 
 **optional arguments:**
 
   -h, --help  show this help message and exit
+
+  --cdb, --centrifuge-database &nbsp; CDB &nbsp; 
+  - path to downloaded (or created) Centrifuge database
 
 
   &nbsp; 
@@ -86,7 +87,7 @@
      Eukfinder read_prep  --r1 "R1.fastq" --r2 "R2.fastq"  \
                           -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
                           -i "adaptor_file" --hg "host_genome_file" \
-                          -o "output_prefix" --cdb  "/path/to/Centrifuge_database" --mhlen40
+                          -o "output_prefix"  --mhlen40
 
 &nbsp; 
 
@@ -118,8 +119,7 @@ files needed as input for Eukfinder short_seqs
 
 ## Usage
      Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n NUMBER_OF_THREADS
-                                  -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE 
-                                 -p PLAST_DATABASE -m PLAST_ID_MAP --cdb CDB
+                                 -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE 
                                  -e E_VALUE --pid PID --cov COV --max_m MAX_M
                                  --mhlen MHLEN --pclass PCLASS --uclass UCLASS
 
@@ -154,15 +154,6 @@ files needed as input for Eukfinder short_seqs
 &nbsp;&nbsp; -t, --taxonomy-update  &nbsp; TAXONOMY_UPDATE &nbsp; 
 - set to True the first time you run otherwise set to False</p>
 
-&nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
-- path to downloaded (or created) PLAST database</p>
-
-&nbsp;&nbsp; -m, --plast-id-map  &nbsp; PLAST_ID_MAP &nbsp; 
-- path to downloaded (or created) PLAST database taxonomy map</p>
-
-&nbsp; --cdb, --centrifuge-database  &nbsp; CDB &nbsp; 
-- path to downloaded (or created) Centrifuge database</p>
-
 &nbsp;&nbsp; -e, --e-value  &nbsp; E_VALUE &nbsp; 
 - e-value threshold for PLAST searches</p>
 
@@ -193,6 +184,15 @@ files needed as input for Eukfinder short_seqs
 
 &nbsp; -h, --help &nbsp;
 - shows the usage and list of parameters and exit</p>
+&nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
+- path to downloaded (or created) PLAST database</p>
+
+&nbsp;&nbsp; -m, --plast-id-map  &nbsp; PLAST_ID_MAP &nbsp; 
+- path to downloaded (or created) PLAST database taxonomy map</p>
+
+&nbsp; --cdb, --centrifuge-database  &nbsp; CDB &nbsp; 
+- path to downloaded (or created) Centrifuge database</p>
+
 &nbsp; -k  &nbsp; 
 - metaSPAde K-mer values, default values are: 21,33,55 can be changed using this option </p><p>
 </p>
@@ -208,9 +208,7 @@ files needed as input for Eukfinder short_seqs
 
      Eukfinder short_seqs --r1 "paired_R1.fastq" --r2 "paired_R2.fastq" --un "unpaired.fastq" \
                           -o output_prefix -n 10 -z 10 -t T --max_m 100 \
-                          -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" \
-                          -e 0.01 --pid 60 --cov 30  \
-                          --cdb "/path/to/Centrifuge_database" --mhlen 50 \
+                          -e 0.01 --pid 60 --cov 30  --mhlen 50  \
                           --pclass "read_prep_paired_results_file" --uclass "read_prep_unpaired_results_file" 
 
 
@@ -238,9 +236,9 @@ files needed as input for Eukfinder short_seqs
 <p>
  &nbsp; 
 
-**Eukfinder_Temps** folder:
+**Intermediate_data** folder:
 - contains folders of intermediate results 
-   - **tmps_output_prefix_DATE** - contains intermediate files from first round of classification
+   -  **tmps_output_prefix_DATE** - contains intermediate files from first round of classification
    -  **Classified_reads** -  contains classification results from the first round of classification 
    -  **output_prefix_metaspades_out** - contains metaSPAdes results 
    -  **Centrifuge_contig_classification** - contains classification results from second round Centrifuge classification of assembled contigs
