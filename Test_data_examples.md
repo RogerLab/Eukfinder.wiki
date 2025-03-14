@@ -32,7 +32,7 @@ test host genome
     - read_prep_p.1.fastq</p>
     - read_prep_p.2.fastq</p>
  - one unpaired fastq file</p>
-    - read_prep_p.1.fastq</p>
+    - read_prep_un.fastq</p>
 
 - <p>Two centrifuge result files for paired and unpaired reads</p>
     - read_prep_centrifuge_P</p>
@@ -51,7 +51,7 @@ test host genome
         - read_prep_p.1.fastq</p>
         - read_prep_p.2.fastq</p>
     - one unpaired fastq file</p>
-        - read_prep_p.1.fastq</p>
+        - read_prep_un.fastq</p>
 
     - <p>Two centrifuge result files for paired and unpaired reads</p>
         - read_prep_centrifuge_P</p>
@@ -62,7 +62,7 @@ test host genome
 
      conda activate Eukfinder
 
-     Eukfinder short_seqs --r1 read_prep_p.1.fastq --r2 read_prep_p.2.fastq --un read_prep_p.1.fastq \
+     Eukfinder short_seqs --r1 read_prep_p.1.fastq --r2 read_prep_p.2.fastq --un read_prep_un.fastq \
                           -o shortread_test -n 10 -z 10 -t T --max_m 100 \
                           -e 0.01 --pid 60 --cov 30 --mhlen 50  \
                           --pclass read_prep_centrifuge_P --uclass read_prep_centrifuge_UP 
