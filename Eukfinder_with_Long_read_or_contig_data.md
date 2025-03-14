@@ -5,11 +5,10 @@
 
 &nbsp; 
 ## Usage
-     Eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN --cdb CBD
+     Eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN 
                                 -n NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS 
-                                -t TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
-                                -e E_VALUE --pid PID --cov COV
-
+                                -t TAXONOMY_UPDATE -e E_VALUE --pid PID --cov COV
+                                
 &nbsp; 
 
   
@@ -26,9 +25,6 @@
 &nbsp; --mhlen, --min-hit-length &nbsp; MHLEN &nbsp; 
  - minimum hit length for Centrifuge searches 
 
-&nbsp;--cdb, --centrifuge-database &nbsp; CDB &nbsp;  
- - path to downloaded (or created) Centrifuge database
-
 &nbsp; -n, --number-of-threads &nbsp; NUMBER_OF_THREADS &nbsp; 
  - number of threads
  
@@ -37,12 +33,6 @@
 
 &nbsp;&nbsp; -t, --taxonomy-update  &nbsp; TAXONOMY_UPDATE &nbsp; 
 - set to True the first time you run otherwise set to False</p>
-
-&nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
-- path to downloaded (or created) PLAST database</p>
-
-&nbsp;&nbsp; -m, --plast-id-map  &nbsp; PLAST_ID_MAP &nbsp; 
-- path to downloaded (or created) PLAST database taxonomy map</p>
 
 &nbsp;&nbsp; -e, --e-value  &nbsp; E_VALUE &nbsp; 
 - e-value threshold for PLAST searches</p>
@@ -58,6 +48,17 @@
   -h, --help 
    - show this help message and exit
 
+&nbsp;--cdb, --centrifuge-database &nbsp; CDB &nbsp;  
+ - path to downloaded (or created) Centrifuge database
+
+&nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
+- path to downloaded (or created) PLAST database</p>
+
+&nbsp;&nbsp; -m, --plast-id-map  &nbsp; PLAST_ID_MAP &nbsp; 
+- path to downloaded (or created) PLAST database taxonomy map</p>
+
+
+
 </p>
 &nbsp; 
 
@@ -68,10 +69,7 @@
      conda activate Eukfinder
 
      python eukfinder.py long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
-                                    -n 48 -z 6 -t False \
-                                    -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" \
-                                    -e 0.01 --pid 60 --cov 30 \
-                                    --cdb "/path/to/Centrifuge_database" --mhlen 100 
+                                    -n 48 -z 6 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 \
 
 <p>
  &nbsp; 
@@ -85,7 +83,7 @@
 
  - log file (Long_seqs_DATE.log) - details of the script running 
  - **Eukfinder_results** folder - location of main results
- - **tmps_output_prefix_date** folder - location of intermediate results
+ - **Intermediate_data** folder - location of intermediate results
 
  &nbsp; 
 
@@ -98,7 +96,7 @@
 <p>
  &nbsp; 
 
-**tmps_output_prefix_date** folder:
+**Intermediate_data** folder:
 - contains intermediate results 
    -  classification results from Centrifuge 
    -  intermediate files from PLAST classification 
