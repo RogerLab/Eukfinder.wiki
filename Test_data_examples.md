@@ -22,9 +22,9 @@ test host genome
      conda activate Eukfinder
 
      Eukfinder read_prep  --r1 EUnkBact_overlap.al-con.ht2.R.1.fastq --r2 EUnkBact_overlap.al-con.ht2.R.2.fastq  \
-                          -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
-                          -i "adaptor_file_location" --hg test.host.fasta \
-                          -o read_prep --cdb  "/path/to/Centrifuge_database" --mhlen 40
+                          -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  --mhlen 40\
+                          -o read_prep  -i "adaptor_file_location" --hg test.host.fasta 
+                          
 
 ## Output files  
 
@@ -64,9 +64,7 @@ test host genome
 
      Eukfinder short_seqs --r1 read_prep_p.1.fastq --r2 read_prep_p.2.fastq --un read_prep_p.1.fastq \
                           -o shortread_test -n 10 -z 10 -t T --max_m 100 \
-                          -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" \
-                          -e 0.01 --pid 60 --cov 30  \
-                          --cdb "/path/to/Centrifuge_database" --mhlen 50 \
+                          -e 0.01 --pid 60 --cov 30 --mhlen 50  \
                           --pclass read_prep_centrifuge_P --uclass read_prep_centrifuge_UP 
 
 
@@ -110,9 +108,7 @@ test host genome
 
      python eukfinder.py long_seqs -l longreads.fastq -o longreads_test  \
                                     -n 48 -z 6 -t False \
-                                    -p "path/to/PLAST_DATABASE" -m "/path/to/PLAST_ID_MAP" \
-                                    -e 0.01 --pid 60 --cov 30 \
-                                    --cdb "/path/to/Centrifuge_database" --mhlen 100 
+                                    -e 0.01 --pid 60 --cov 30 --mhlen 100 
 
 <p>
 ## Output files
