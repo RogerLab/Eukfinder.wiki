@@ -74,7 +74,8 @@
   --cdb, --centrifuge-database &nbsp; CDB &nbsp; 
   - path to downloaded (or created) Centrifuge database
 
-
+  --qenc, --quality-encoding (default value phred64)
+  - allows you to change the fastq quality coding to PHRED+33 using value phred33
   &nbsp; 
 &nbsp; 
 
@@ -105,11 +106,22 @@ files needed as input for Eukfinder short_seqs
    - output_prefix_centrifuge_UP (--ulcass input Eukfinder short_seqs)
 
 
-&nbsp; 
 
-  &nbsp; 
 
-  
+## Note: 
+
+We have created a special case of read_prep called **read_prep_env** that can be used when samples do not contain host reads that need to be removed like in environmental samples. This special case does not require you to specify a host genome. Other than --hg all other parameters are the same and can be used
+
+
+## Example command line to run Eukfinder read_prep_env
+
+     conda activate Eukfinder
+
+     Eukfinder read_prep_env  --r1 "R1.fastq" --r2 "R2.fastq" -n 10 --hcrop 10  \
+                              -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
+                              -i "adaptor_file"  -o "output_prefix"  --mhlen40 
+
+
 
 
 # 2. Running Eukfinder short_seqs
