@@ -16,15 +16,15 @@ Welcome to the Eukfinder Wiki Page.
 
   
 # PUBLICATIONS
-The Eukfinder paper has been published in bioRxiv as of December, 2023: [Eukfinder: a pipeline to retrieve microbial eukaryote genomes from metagenomic sequencing data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0)
+The Eukfinder paper has been published in mBio as of April, 2025: [Eukfinder: a pipeline to retrieve microbial eukaryote genome sequences from metagenomic data.](https://doi.org/10.1128/mbio.00699-25)
 
 &nbsp; 
 
   &nbsp; 
 
-  
+ 
 # DOWNLOADS
-As of January 2025, we are providing pre-built Eukfinder databases for users to download. 
+As of April 2025, we are providing pre-built Eukfinder databases for users to download. 
 
 For all available downloads, please refer to [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/).
 
@@ -40,11 +40,13 @@ Dayana E. Salas-Leiva
 
 Dandan Zhao
 
+Katherine A. Dunn
+
 Jason Shao
 
 [Andrew J. Roger](http://rogerlab.biochemistryandmolecularbiology.dal.ca/)
 
 For technical issues, bug reports, and code contributions, please submit a [github issue](https://github.com/RogerLab/Eukfinder/issues)
 
-Page Updated: 2025/01/25
+Page Updated: 2025/04/15
 
