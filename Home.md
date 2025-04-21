@@ -3,24 +3,17 @@ Welcome to the Eukfinder Wiki Page.
 # Table of Contents 
 1. [About Eukfinder](https://github.com/RogerLab/Eukfinder/wiki/About-Eukfinder)
 2. [Manual](https://github.com/RogerLab/Eukfinder/wiki/Manual)
-   - 
+    
    - [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)
    - [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_reads_or_contig_data)
    - [Test data examples](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
+
 3. [FAQ](https://github.com/RogerLab/Eukfinder/wiki/FAQ)
 4. [Related tools](https://github.com/RogerLab/Eukfinder/wiki/Related-tools)
-
-&nbsp; 
-
-  &nbsp; 
 
   
 # PUBLICATIONS
 The Eukfinder paper has been published in mBio as of April, 2025: [Eukfinder: a pipeline to retrieve microbial eukaryote genome sequences from metagenomic data.](https://doi.org/10.1128/mbio.00699-25)
-
-&nbsp; 
-
-  &nbsp; 
 
  
 # DOWNLOADS
@@ -29,11 +22,7 @@ As of April 2025, we are providing pre-built Eukfinder databases for users to do
 For all available downloads, please refer to [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/).
 
 
-&nbsp; 
-
-  &nbsp; 
-
-  
+ 
 
 # Authors/Contributors
 Dayana E. Salas-Leiva
