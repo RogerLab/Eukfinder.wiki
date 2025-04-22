@@ -15,26 +15,80 @@ Introduction
 
 Eukfinder is designed for the classification of eukaryotic sequences in metagenomic data. It processes Illumina short reads (Eukfinder_short) and assemblies/long-read data (Eukfinder_long) through automated classification steps. Users can also apply an additional manual binning workflow to refine nuclear and mitochondrial genomes.
 
-Features:
+**Features**:
 - reference-independent and cultivation-free
 - separate reads or contigs into five groups: Bacteria, Archaeal, Eukaryotic, Viral, and Unknown.
 - generate a fasta file with Euk and unknown contigs for binning
 
 
-
 System Requirements
 ===================
+The resource requirements for this pipeline will vary greatly based on the amount of data
+being processed, but due to large memory requirements of many software used (Centrifuge and 
+metaSPAdes to name a few), we recommend the following minimal setup.
 
-* **Disk space**: 
+### Disk Space
 
-* **Memory**: 
+**Minimum required**: ~200 GB
 
-* **Dependencies**: 
+**Recommended**: ≥ 300 GB if using full Centrifuge and PLAST databases
+
+Breakdown:
+
+Centrifuge database: 100–150 GB
+
+PLAST database: 6–15 GB
+
+Temporary files (assembly, classification, binning): varies depending on sample size (expect 5–50 GB per sample)
+
+Output folders for each sample (classified reads, bins, intermediate files): varies
+
+### Memory (RAM)
+
+**Minimum required**: 32 GB
+
+**Recommended**: 64–128 GB for larger metagenomic samples
+
+Some components like metaSPAdes and Centrifuge benefit greatly from higher RAM, especially during classification and assembly steps.
+
+### Dependencies
+
+All required software can be installed via the Eukfinder conda package (see Installation Instructions).
+
+✅ Recommended: Install using *conda install -c bioconda eukfinder* to automatically handle all dependencies.
+
+Manual Installation (Not Recommended)
+If you prefer to install the environment manually, you’ll need to install the following tools and libraries individually:
+
+* python >= 3.7
+* numpy
+* pandas
+* joblib
+* pyqt=5
+* spades
+* seqkit
+* trimmomatic
+* centrifuge
+* bowtie2
+* pip
+* plast
+
+⚠️ Manual installation may lead to version compatibility issues. Use with caution.
 
     **MacOS NOTE:** MacOS and other non-Linux operating systems are *not*
     explicitly supported by the developers.
 
-* **Network connectivity**: 
+### Network connectivity 
+
+Required to:
+
+* Download databases from the Eukfinder server (e.g., Centrifuge, PLAST, host genome)
+
+* Install packages via conda and pip
+
+* Optional: access NCBI or other public taxonomic databases during custom DB building
+
+Tip: Use a high-speed connection to download the databases efficiently. The full set may take several hours on slower networks.
 
 
 
@@ -55,10 +109,10 @@ If you don’t already have Anaconda or Miniconda installed, you can follow thes
 
 ## 1. Created environment and install eukfinder
 
-```sh
+```
 conda create -n eukfinder -c bioconda eukfinder
 ```
-&nbsp;
+
 ## 2. Download or build databases
  
   Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/)
@@ -67,19 +121,19 @@ conda create -n eukfinder -c bioconda eukfinder
 - Human Genome for read decontamination
 - Read Adapters for Illumina sequencing
 
-```shell
+```
 eukfinder download_db
 ```
 
- Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
+Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
 
- &nbsp;
+
 
 ## 3. Activate eukfinder environment before running the command 
 
 **If you have Conda 4.4 or later:**
 
-```shell
+```
 conda init
 conda activate eukfinder
 ```
@@ -87,12 +141,11 @@ After this, you can run Eukfinder commands.
 
 **If you have Conda prior to 4.4:**
 
-```shell
+```
 source activate eukfinder
 ```
 Then run Eukfinder commands.
 
-&nbsp;
 
 Eukfinder Databases
 ==================
@@ -101,21 +154,13 @@ Eukfinder requires two separate databases, one for Centrifuge and one for PLAST.
 Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/) 
 
 For more spcecifics see [Download or build databases](#2.-download-or-build-databases) section above 
-&nbsp;
-
-&nbsp;
-</p>
-
 
 
 Using Eukfinder to classify short read data 
 ==============================
 
 **Quick start guide, for details on variables and how to run see [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Illumina-short-reads)  page**
-&nbsp;
 
-&nbsp;
-</p>
 
 
  **eukfinder read_prep**
@@ -125,7 +170,6 @@ Using Eukfinder to classify short read data
                                  --qscore QSCORE --mlen MLEN --mhlen MHLEN
                                  --hg HG -o OUT_NAME --cdb CDB
 
-  &nbsp;
 
 **eukfinder short_seqs**
 
@@ -136,18 +180,11 @@ Using Eukfinder to classify short read data
                                  --mhlen MHLEN --pclass PCLASS --uclass UCLASS
 
 
-&nbsp;
 
-&nbsp;
-</p>
 
 Using Eukfinder to classify long read data or assembled contigs
 ==============================
 **Quick start guide, for details on variables and how to run see [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Long-reads-or-contigs) page**
-&nbsp;
-
-&nbsp;
-</p>
 
 **eukfinder long_seqs**
 
@@ -155,10 +192,6 @@ Using Eukfinder to classify long read data or assembled contigs
                                 -n NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS 
                                 -t TAXONOMY_UPDATE -p PLAST_DATABASE -m PLAST_ID_MAP
                                 -e E_VALUE --pid PID --cov COV
-&nbsp;
-
-
-
 
 
 Custom Databases
@@ -167,9 +200,6 @@ Custom Databases
 We realize the standard database may not suit everyone's needs.  Eukfinder
 also allows creation of customized databases.
 
-&nbsp;
-
-&nbsp;
 
 
 
@@ -180,5 +210,4 @@ Low-complexity sequences, e.g. "ACACACACACACACACACACACACAC", are known
 to occur in many different organisms and are typically less informative
 for use in alignments; the BLAST programs often mask these sequences by
 default.  
-
 

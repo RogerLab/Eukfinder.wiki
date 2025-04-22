@@ -3,13 +3,12 @@ Welcome to the Eukfinder Wiki Page.
 # Table of Contents 
 1. [About Eukfinder](https://github.com/RogerLab/Eukfinder/wiki/About-Eukfinder)
 2. [Manual](https://github.com/RogerLab/Eukfinder/wiki/Manual)
-    
-   - [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)
-   - [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_reads_or_contig_data)
-   - [Test data examples](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
+   
+  **Command Line Overview**
 
-3. [FAQ](https://github.com/RogerLab/Eukfinder/wiki/FAQ)
-4. [Related tools](https://github.com/RogerLab/Eukfinder/wiki/Related-tools)
+  * [Running Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)
+  * [Running Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_reads_or_contig_data)
+  * [Examples with Test data](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
 
   
 # PUBLICATIONS
@@ -20,8 +19,6 @@ The Eukfinder paper has been published in mBio as of April, 2025: [Eukfinder: a 
 As of April 2025, we are providing pre-built Eukfinder databases for users to download. 
 
 For all available downloads, please refer to [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/).
-
-
  
 
 # Authors/Contributors
