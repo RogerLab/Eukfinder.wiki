@@ -60,7 +60,7 @@ All required software can be installed via the Eukfinder conda package (see Inst
 Manual Installation (Not Recommended)
 If you prefer to install the environment manually, you’ll need to install the following tools and libraries individually:
 
-* python >= 3.7
+* python==3.12.8
 * numpy
 * pandas
 * joblib
@@ -72,11 +72,11 @@ If you prefer to install the environment manually, you’ll need to install the 
 * bowtie2
 * pip
 * plast
+* ete3==3.1.3
 
 ⚠️ Manual installation may lead to version compatibility issues. Use with caution.
 
-    **MacOS NOTE:** MacOS and other non-Linux operating systems are *not*
-    explicitly supported by the developers.
+**MacOS NOTE:** MacOS and other non-Linux operating systems are **not** explicitly supported by the developers.
 
 ### Network connectivity 
 
