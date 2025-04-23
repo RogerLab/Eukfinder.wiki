@@ -1,8 +1,9 @@
 Welcome to the Eukfinder Wiki Page. 
 
-# Table of Contents 
-1. [About Eukfinder](https://github.com/RogerLab/Eukfinder/wiki/About-Eukfinder)
-2. [Manual](https://github.com/RogerLab/Eukfinder/wiki/Manual)
+# User Guide
+
+  * [About Eukfinder](https://github.com/RogerLab/Eukfinder/wiki/About-Eukfinder)
+  * [Manual](https://github.com/RogerLab/Eukfinder/wiki/Manual)
    
   **Command Line Overview**
 
@@ -34,5 +35,5 @@ Jason Shao
 
 For technical issues, bug reports, and code contributions, please submit a [github issue](https://github.com/RogerLab/Eukfinder/issues)
 
-Page Updated: 2025/04/15
+Page Updated: 2025/04/22
 
