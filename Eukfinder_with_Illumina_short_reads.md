@@ -1,15 +1,13 @@
 # Running Eukfinder with short read Illumina data requires two steps
-### 1. **Eukfinder read_prep** to remove adapters, low quality data, and host sequences
-### 2. **Eukfinder short_seqs** to classify short reads as bacterial, eukaryote, archaea, misc or unk, assemble those sequences indentified as Eukaryote or unknown using metaSdes, and then reclassify contigs
 
-&nbsp; 
-
-  &nbsp; 
+ 1. **Eukfinder read_prep** to remove adapters, low quality data, and host sequences
+ 2. **Eukfinder short_seqs** to classify short reads as bacterial, eukaryote, archaea, misc or unk, assemble those sequences indentified as Eukaryote or unknown using metaSdes, and then reclassify contigs
 
 
-# 1. Preparing samples using Eukfinder read_prep
-&nbsp; 
-## Usage 
+
+## 1. Preparing samples using Eukfinder read_prep
+
+### Usage 
 
         Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
                                  --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE
@@ -17,11 +15,8 @@
                                  --hg HG -o OUT_NAME 
 
 
-
-&nbsp; 
-
   
-## Required arguments:
+### Required arguments:
 
   **Description**
 
@@ -65,7 +60,6 @@
   - prefix to be used for output files
 
 
-&nbsp; 
 
 **optional arguments:**
 
@@ -81,7 +75,7 @@
 
   
 
-## Example command line to run Eukfinder read_prep
+### Example command line to run Eukfinder read_prep
 
      conda activate Eukfinder
 
@@ -90,10 +84,9 @@
                           -i "adaptor_file" --hg "host_genome_file" \
                           -o "output_prefix"  --mhlen40
 
-&nbsp; 
 
   
-## Expected output from Eukfinder read_prep
+### Expected output from Eukfinder read_prep
 
 log file with run information from the script (Read_prep_date.log)
 files needed as input for Eukfinder short_seqs
@@ -108,12 +101,12 @@ files needed as input for Eukfinder short_seqs
 
 
 
-## Note: 
+### Note: 
 
 We have created a special case of read_prep called **read_prep_env** that can be used when samples do not contain host reads that need to be removed like in environmental samples. This special case does not require you to specify a host genome. Other than --hg all other parameters are the same and can be used
 
 
-## Example command line to run Eukfinder read_prep_env
+### Example command line to run Eukfinder read_prep_env
 
      conda activate Eukfinder
 
@@ -124,24 +117,19 @@ We have created a special case of read_prep called **read_prep_env** that can be
 
 
 
-# 2. Running Eukfinder short_seqs
-&nbsp; 
+## 2. Running Eukfinder short_seqs
 
 
-
-## Usage
+### Usage
      Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n NUMBER_OF_THREADS
                                  -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE 
                                  -e E_VALUE --pid PID --cov COV --max_m MAX_M
                                  --mhlen MHLEN --pclass PCLASS --uclass UCLASS
 
 
-&nbsp; 
-
-  &nbsp; 
 
   
-## Required arguments
+### Required arguments
 
 **Description**
 
@@ -207,14 +195,10 @@ We have created a special case of read_prep called **read_prep_env** that can be
 
 &nbsp; -k  &nbsp; 
 - metaSPAde K-mer values, default values are: 21,33,55 can be changed using this option </p><p>
-</p>
-&nbsp; 
-
-  &nbsp; 
 
   
 
-## Example command to run Eukfinder short_seqs
+### Example command to run Eukfinder short_seqs
 
      conda activate Eukfinder
 
@@ -224,14 +208,10 @@ We have created a special case of read_prep called **read_prep_env** that can be
                           --pclass "read_prep_paired_results_file" --uclass "read_prep_unpaired_results_file" 
 
 
-<p>
- &nbsp; 
-
-  &nbsp; 
 
 
                      
-## Expected output from Eukfinder short_seqs
+### Expected output from Eukfinder short_seqs
 
 
  - log file (Class_DATE.log) - details of the script running 
@@ -241,15 +221,13 @@ We have created a special case of read_prep called **read_prep_env** that can be
  &nbsp; 
 
 **Eukfinder_results** folder:
-- this will contain the classified assembled contigs (scf=scaffold) by classification type
-- naming format for files is: scf_output_prefix.Classification.fasta
--  There can be up to 6 different classification files: Euk, Unk, EUnk (combined Euk and Unk), Bact, Arch, and Misc, 
+- This will contain the classified assembled contigs (scf=scaffold) by classification type
+- Naming format for files is: scf_output_prefix.Classification.fasta
+-  There can be up to 6 different classification files: Euk, Unk, EUnk (combined Euk and Unk), Bact, Arch, and Misc. 
 
-<p>
- &nbsp; 
 
 **Intermediate_data** folder:
-- contains folders of intermediate results 
+contains folders of intermediate results 
    -  **tmps_output_prefix_DATE** - contains intermediate files from first round of classification
    -  **Classified_reads** -  contains classification results from the first round of classification 
    -  **output_prefix_metaspades_out** - contains metaSPAdes results 
