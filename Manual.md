@@ -197,17 +197,7 @@ Using Eukfinder to classify long read data or assembled contigs
 Custom Databases
 ================
 
-We realize the standard database may not suit everyone's needs.  Eukfinder
-also allows creation of customized databases.
+We realize the standard database may not suit everyone's needs.  
+Eukfinder also allows creation of customized databases.
 
-
-
-
-Masking of Low-complexity Sequences
-===================================
-
-Low-complexity sequences, e.g. "ACACACACACACACACACACACACAC", are known
-to occur in many different organisms and are typically less informative
-for use in alignments; the BLAST programs often mask these sequences by
-default.  
-
+Instructions on how to Build custom DBs can be found [here](https://github.com/RogerLab/Eukfinder/tree/main/Building_custom_DB)
