@@ -2,7 +2,6 @@
 # Example dataset to test Eukfinder with short read data
 -  test data can be downloaded from [short_reads](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_dataset/)
 
-&nbsp;
 
 
 ## 1. Prepare short read using **Eukfinder read_prep**
@@ -19,12 +18,13 @@ test host genome
 &nbsp;
 ## Example command line to run Eukfinder read_prep with test data
 
+```
      conda activate Eukfinder
 
      Eukfinder read_prep  --r1 test_R1.fastq --r2 test_R2.fastq  \
                           -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  --mhlen 40\
                           -o read_prep  -i "adaptor_file_location" --hg test.host.fasta 
-                          
+```
 
 ## Output files  
 
@@ -43,7 +43,7 @@ test host genome
     - read_prep_centrifuge_UP</p>
 
  read_prep output files can also be downloaded from [prep output](https://perun.biochem.dal.ca/Eukfinder/test_files/short_reads_workflow/shortread_preparation_results/)
- <p>&nbsp;&nbsp;
+
 
 ## 2. Short reads classification using **Eukfinder short_seqs**
 &nbsp;
@@ -68,13 +68,14 @@ test host genome
 &nbsp;
 ## Example command to run Eukfinder short_seqs with test data
 
+```
      conda activate Eukfinder
 
      Eukfinder short_seqs --r1 read_prep_p.1.fastq --r2 read_prep_p.2.fastq --un read_prep_un.fastq \
                           -o shortread_test -n 10 -z 10 -t T --max_m 100 \
                           -e 0.01 --pid 60 --cov 30 --mhlen 50  \
                           --pclass read_prep_centrifuge_P --uclass read_prep_centrifuge_UP 
-
+```
 
 ## Output files
 

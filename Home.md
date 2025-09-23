@@ -8,7 +8,7 @@ Welcome to the Eukfinder Wiki Page.
   **Command Line Overview**
 
   * [Running Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)
-  * [Running Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_reads_or_contig_data)
+  * [Running Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_read_or_contig_data)
   * [Examples with Test data](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
 
   

@@ -59,6 +59,11 @@
   -o, --out_name &nbsp;  OUT_NAME &nbsp; 
   - prefix to be used for output files
 
+  - **Important Note:**
+The `-o` or `--out_name` parameter should be a simple filename prefix only.
+It must not include any path (e.g., /home/user/output_prefix will cause an error).
+Eukfinder saves all outputs to the current directory, and assumes it is writable.
+Please make sure to run it inside a folder where you have permission to write files.
 
 
 **optional arguments:**
@@ -66,12 +71,14 @@
   -h, --help  show this help message and exit
 
   --cdb, --centrifuge-database &nbsp; CDB &nbsp; 
-  - path to downloaded (or created) Centrifuge database
+  - path to downloaded (or created) **Basename** of Centrifuge index files
+  - **Important Note:**
+    Make sure to define the Centrifuge database using the common filename prefix 
+(before .1.cf, .2.cf, etc.), not the full path to a single .cf file.
 
   --qenc, --quality-encoding (default value phred64)
   - allows you to change the fastq quality coding to PHRED+33 using value phred33
-  &nbsp; 
-&nbsp; 
+
 
   
 
@@ -144,6 +151,11 @@ We have created a special case of read_prep called **read_prep_env** that can be
 
 &nbsp;&nbsp; -o, --out_name &nbsp; OUT_NAME &nbsp; 
 - prefix for output results</p>
+- **Important Note:**
+The `-o` or `--out_name` parameter should be a simple filename prefix only.
+It must not include any path (e.g., /home/user/output_prefix will cause an error).
+Eukfinder saves all outputs to the current directory, and assumes it is writable.
+Please make sure to run it inside a folder where you have permission to write files.
 
 &nbsp;&nbsp; -n, --number-of-threads  &nbsp; NUMBER_OF_THREADS &nbsp; 
 - number of threads</p>
@@ -191,7 +203,9 @@ We have created a special case of read_prep called **read_prep_env** that can be
 - path to downloaded (or created) PLAST database taxonomy map</p>
 
 &nbsp; --cdb, --centrifuge-database  &nbsp; CDB &nbsp; 
-- path to downloaded (or created) Centrifuge database</p>
+- path to downloaded (or created) **Basename** of Centrifuge index files</p>
+- **Important Note:**
+    Make sure to define the Centrifuge database using the common filename prefix (before .1.cf, .2.cf, etc.), not the full path to a single .cf file.
 
 &nbsp; -k  &nbsp; 
 - metaSPAde K-mer values, default values are: 21,33,55 can be changed using this option </p><p>

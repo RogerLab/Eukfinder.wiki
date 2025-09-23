@@ -1,9 +1,10 @@
 # Running Eukfinder with long read data (PACBIO or ONT) or assembled contigs
+
 **Notes**
  - long read data is assumed to have already gone through basecalling, adapter trimming and quality control before using Eukfinder and should be in fastq format (.fastq or .fq)
  - assembled contigs are expected to be in fasta format (.fasta or .fa)
 
-&nbsp; 
+
 ## Usage
      Eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN 
                                 -n NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS 
@@ -21,6 +22,11 @@
 
 &nbsp;&nbsp; -o, --out_name &nbsp; OUT_NAME &nbsp; 
 - prefix for output results
+- **Important Note:**
+The `-o` or `--out_name` parameter should be a simple filename prefix only.
+It must not include any path (e.g., /home/user/output_prefix will cause an error).
+Eukfinder saves all outputs to the current directory, and assumes it is writable.
+Please make sure to run it inside a folder where you have permission to write files.
 
 &nbsp; --mhlen, --min-hit-length &nbsp; MHLEN &nbsp; 
  - minimum hit length for Centrifuge searches 
@@ -49,7 +55,10 @@
    - show this help message and exit
 
 &nbsp;--cdb, --centrifuge-database &nbsp; CDB &nbsp;  
- - path to downloaded (or created) Centrifuge database
+  - path to downloaded (or created) **Basename** of Centrifuge index files
+  - **Important Note:**
+    Make sure to define the Centrifuge database using the common filename prefix 
+(before .1.cf, .2.cf, etc.), not the full path to a single .cf file.
 
 &nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
 - path to downloaded (or created) PLAST database</p>
@@ -59,22 +68,16 @@
 
 
 
-</p>
-&nbsp; 
 
-  &nbsp; 
 
 ## Example command to run Eukfinder_long
 
+```
      conda activate Eukfinder
 
      Eukfinder long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
                                     -n 48 -z 6 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 
-
-<p>
- &nbsp; 
-
-  &nbsp; 
+```
 
 
                      
@@ -93,13 +96,10 @@
 - final result format will vary depending on input sequence type 
   - long read fastq files will result in fastq files with naming format of: output_prefix.Classification_type.un.fq
   - assembled read files will result in fasta files with naming format of: output_prefix.Classification_type.fasta
-<p>
- &nbsp; 
+
+  
 
 **Intermediate_data** folder:
 - contains intermediate results 
    -  classification results from Centrifuge 
    -  intermediate files from PLAST classification 
-
-
-

@@ -125,7 +125,7 @@ conda create -n eukfinder -c bioconda eukfinder
 eukfinder download_db
 ```
 
-Users can flexibly customize the reference data (see [here](https://github.com/dzhao2019/eukfindertest/wiki/Build-a-customized-reference-database))
+Users can flexibly customize the reference data (see [here](https://github.com/RogerLab/Eukfinder/blob/main/Building_custom_DB/README.md))
 
 
 
@@ -153,13 +153,13 @@ Eukfinder Databases
 Eukfinder requires two separate databases, one for Centrifuge and one for PLAST.  
 Default reference databases can be downloaded from [Eukfinder Databases](https://perun.biochem.dal.ca/Eukfinder/) 
 
-For more spcecifics see [Download or build databases](#2.-download-or-build-databases) section above 
+For more spcecifics see [Download or build databases](https://github.com/RogerLab/Eukfinder/blob/main/Building_custom_DB/README.md) section. 
 
 
 Using Eukfinder to classify short read data 
 ==============================
 
-**Quick start guide, for details on variables and how to run see [Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Illumina-short-reads)  page**
+**Quick start guide, for details on variables and how to run see [Eukfinder_with_Illumina_short_reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)  page**
 
 
 
@@ -184,7 +184,7 @@ Using Eukfinder to classify short read data
 
 Using Eukfinder to classify long read data or assembled contigs
 ==============================
-**Quick start guide, for details on variables and how to run see [Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder-with-Long-reads-or-contigs) page**
+**Quick start guide, for details on variables and how to run see [Eukfinder_with_Long_read_or_contig_data](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_read_or_contig_data) page**
 
 **eukfinder long_seqs**
 
@@ -200,4 +200,4 @@ Custom Databases
 We realize the standard database may not suit everyone's needs.  
 Eukfinder also allows creation of customized databases.
 
-Instructions on how to Build custom DBs can be found [here](https://github.com/RogerLab/Eukfinder/tree/main/Building_custom_DB)
+Instructions on how to Build custom DBs can be found [here](https://github.com/RogerLab/Eukfinder/blob/main/Building_custom_DB/README.md)
