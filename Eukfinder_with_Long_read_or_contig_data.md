@@ -68,8 +68,8 @@
 
      conda activate Eukfinder
 
-     python eukfinder.py long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
-                                    -n 48 -z 6 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 \
+     Eukfinder long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
+                                    -n 48 -z 6 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 
 
 <p>
  &nbsp; 
