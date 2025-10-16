@@ -20,6 +20,8 @@ Eukfinder is designed for the classification of eukaryotic sequences in metageno
 - separate reads or contigs into five groups: Bacteria, Archaeal, Eukaryotic, Viral, and Unknown.
 - generate a fasta file with Euk and unknown contigs for binning
 
+**Warning!**
+Eukfinder is not deadlock-safe, please avoid running parallel instances!
 
 System Requirements
 ===================
