@@ -21,10 +21,10 @@
   **Description**
 
   --r1, --reads-r1 &nbsp; R1
-  - left fastq file,  must have .fastq or .fq ending
+  - left fastq file,  must have .fastq or .fq ending it does not take gzipped files
 
   --r2, --reads-r2 &nbsp; R2
- - right fastq file,  must have .fastq or .fq ending
+ - right fastq file,  must have .fastq or .fq endingit does not take gzipped files
 
   -n, --threads &nbsp;  THREADS 
   - number of threads
