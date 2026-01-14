@@ -55,14 +55,14 @@ Input: raw paired FASTQ (R1 and R2, uncompressed)
 
 ### Step-by-Step Instructions
 
-#### Step 1: Prepare Your Files
+**Step 1: Prepare Your Files**
 
 Make sure your files are:
 - **Uncompressed** (not `.gz`)
 - **Named clearly**: `sample_R1.fastq`, `sample_R2.fastq`
 - **In same directory**
 
-#### Step 2a: For Environmental Samples (NO host DNA)
+**Step 2a: For Environmental Samples (NO host DNA)**
 
 Run `read_prep_env` (faster option):
 
@@ -82,7 +82,7 @@ eukfinder read_prep_env \
 - `sample_name_centrifuge_P` - Centrifuge results (paired)
 - `sample_name_centrifuge_UP` - Centrifuge results (unpaired)
 
-#### Step 2b: For Samples WITH Host DNA (clinical, cultured)
+**Step 2b: For Samples WITH Host DNA (clinical, cultured)**
 
 Run `read_prep` with host genome:
 
@@ -98,7 +98,7 @@ eukfinder read_prep \
 
 **Output files:** Same as Step 2a above
 
-#### Step 3: Run short_seqs
+**Step 3: Run short_seqs**
 
 Use the output files from Step 2a or 2b:
 
@@ -141,7 +141,7 @@ Input: cleaned FASTQ (R1 and R2, uncompressed)
 
 ### Step-by-Step Instructions
 
-#### Step 1: Prepare Your Files
+**Step 1: Prepare Your Files**
 
 Make sure your files are:
 - **Uncompressed** (not `.gz`)
@@ -151,11 +151,11 @@ Make sure your files are:
 If you have unpaired/orphan reads, prepare that file too:
 - File name: `sample_unpaired.fastq` (uncompressed)
 
-#### Step 2a: If You HAVE Unpaired Reads
+**Step 2a: If You HAVE Unpaired Reads**
 
 Skip this section and go to Step 3.
 
-#### Step 2b: If You DON'T Have Unpaired Reads
+**Step 2b: If You DON'T Have Unpaired Reads**
 
 Create a minimal dummy unpaired reads file:
 
@@ -166,7 +166,7 @@ head -200 sample_R1.fastq > temp_unpaired.fastq
 
 This is a minimal file that satisfies the requirement for unpaired reads.
 
-#### Step 3: Run centrifuge (if you have unpaired reads)
+**Step 3: Run centrifuge (if you have unpaired reads)**
 
 If you have actual unpaired reads, run centrifuge to classify them:
 
@@ -183,7 +183,7 @@ centrifuge -x /path/to/centrifuge_db \
   -S sample_centrifuge_UP
 ```
 
-#### Step 4: Run short_seqs
+**Step 4: Run short_seqs**
 
 ```bash
 eukfinder short_seqs \
@@ -219,14 +219,14 @@ Input: Long reads or assembled contigs
 
 ### Step-by-Step Instructions
 
-#### Step 1: Prepare Your File
+**Step 1: Prepare Your File**
 
 Make sure your file is:
 - **Uncompressed** (not `.gz`)
 - **Named clearly**: `contigs.fasta` or `long_reads.fastq`
 - **Valid format**: FASTA or FASTQ
 
-#### Step 2: Run long_seqs
+**Step 2: Run long_seqs**
 
 ```bash
 eukfinder long_seqs \
