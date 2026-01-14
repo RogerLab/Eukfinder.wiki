@@ -17,9 +17,9 @@ For detailed documentation and comprehensive guides, please refer to our [**User
 ## Workflows & Decision Guide
 
 **Getting started?** Check our [**Workflows page**](Workflows) for step-by-step instructions on:
-- How to use raw paired-end reads (environmental or clinical)
-- How to use cleaned/trimmed reads
-- How to use long reads or assembled contigs
+- [How to use raw paired-end reads](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-1-you-have-rawuntrimmed-paired-end-fastq-files)
+- [How to use cleaned/trimmed reads](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-2-you-have-pre-cleanedtrimmed-fastq-files)
+- [How to use long reads or assembled contigs](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-2-you-have-pre-cleanedtrimmed-fastq-files)
 
 
 ## Frequently Asked Questions
