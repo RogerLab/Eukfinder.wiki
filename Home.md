@@ -7,19 +7,21 @@ Welcome to the Eukfinder Wiki Page.
 ## Manual
 
 For detailed documentation and comprehensive guides, please refer to our [**User Manual**](Manual). 
-   
+
+
 ## Detailed parameter explanations
 
   * [Running Eukfinder with Illumina short reads](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Illumina_short_reads)
   * [Running Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_read_or_contig_data)
   * [Examples with Test data](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
 
+
 ## Workflows & Decision Guide
 
 **Getting started?** Check our [**Workflows page**](Workflows) for step-by-step instructions on:
-- [How to use raw paired-end reads](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-1-you-have-rawuntrimmed-paired-end-fastq-files)
-- [How to use cleaned/trimmed reads](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-2-you-have-pre-cleanedtrimmed-fastq-files)
-- [How to use long reads or assembled contigs](https://github.com/RogerLab/Eukfinder/wiki/Workflows#workflow-2-you-have-pre-cleanedtrimmed-fastq-files)
+- How to use raw paired-end reads
+- How to use cleaned/trimmed reads
+- How to use long reads or assembled contigs
 
 
 ## Frequently Asked Questions
