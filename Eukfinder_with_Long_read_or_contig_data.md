@@ -1,8 +1,8 @@
 # Running Eukfinder with long read data (PACBIO or ONT) or assembled contigs
 
 **Notes**
- - long read data is assumed to have already gone through basecalling, adapter trimming and quality control before using Eukfinder and should be in fastq format (.fastq or .fq)
- - assembled contigs are expected to be in fasta format (.fasta or .fa)
+ - long read data is assumed to have already gone through basecalling, adapter trimming and quality control before using Eukfinder and should be in fastq format (.fastq or .fq) you can not use gzipped files
+ - assembled contigs are expected to be in fasta format (.fasta or .fa) you can not use gzipped files
 
 
 ## Usage
