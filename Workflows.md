@@ -43,9 +43,6 @@ Input: raw paired FASTQ (R1 and R2, uncompressed)
                  Output: classified contigs
 ```
 
-
-![Input_raw_fastq](https://github.com/RogerLab/Eukfinder/blob/main/.github/Input_raw_paired_fastq.png)
-
 ### Decision: read_prep vs read_prep_env
 
 | Question | read_prep | read_prep_env |
@@ -141,8 +138,6 @@ Input: cleaned FASTQ (R1 and R2, uncompressed)
                        ↓
             Output: classified contigs
 ```
-
-![Input_cleaned_fastq](https://github.com/RogerLab/Eukfinder/blob/main/.github/Input_cleaned_fastq.png)
 
 ### Step-by-Step Instructions
 
@@ -289,13 +284,10 @@ Found in `Eukfinder_results/` folder:
 
 - All input files **MUST be uncompressed**
 - Decompress using: `gunzip *.fastq.gz`
-- EukFinder does NOT support `.gz` files natively
-- Check file status: `file your_file.fastq`
 
 ### About Databases
 
 - Centrifuge database required for all workflows
-- PLAST database recommended for protein search
 - Download databases using: `eukfinder install`
 
 ### About Parameters
