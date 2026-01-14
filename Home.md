@@ -14,6 +14,14 @@ For detailed documentation and comprehensive guides, please refer to our [**User
   * [Running Eukfinder with Long reads or contigs](https://github.com/RogerLab/Eukfinder/wiki/Eukfinder_with_Long_read_or_contig_data)
   * [Examples with Test data](https://github.com/RogerLab/Eukfinder/wiki/Test_data_examples)
 
+## Workflows & Decision Guide
+
+**Getting started?** Check our [**Workflows page**](Workflows) for step-by-step instructions on:
+- How to use raw paired-end reads (environmental or clinical)
+- How to use cleaned/trimmed reads
+- How to use long reads or assembled contigs
+
+
 ## Frequently Asked Questions
 
 For quick answers to common questions, see our [**FAQ**](FAQ).
