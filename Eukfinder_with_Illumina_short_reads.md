@@ -9,10 +9,12 @@
 
 ### Usage 
 
-        Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP
-                                 --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE
-                                 --qscore QSCORE --mlen MLEN --mhlen MHLEN
-                                 --hg HG -o OUT_NAME 
+```text
+        Eukfinder read_prep [-h] --r1 R1 --r2 R2 -n THREADS -i ILLUMINA_CLIP \
+                                 --hcrop HCROP -l LEADING_TRIM -t TRAIL_TRIM --wsize WSIZE \
+                                 --qscore QSCORE --mlen MLEN --mhlen MHLEN \
+                                 --hg HG -o OUT_NAME  [--cdb Centrifuge_DB_common_filename_prefix]
+```
 
 
   
@@ -84,12 +86,14 @@ Please make sure to run it inside a folder where you have permission to write fi
 
 ### Example command line to run Eukfinder read_prep
 
+```text
      conda activate Eukfinder
 
      Eukfinder read_prep  --r1 "R1.fastq" --r2 "R2.fastq"  \
                           -n 10 --hcrop 10 -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
                           -i "adaptor_file" --hg "host_genome_file" \
-                          -o "output_prefix"  --mhlen40
+                          -o "output_prefix"  --mhlen40 [--cdb Centrifuge_DB_common_filename_prefix]
+```
 
 
   
@@ -115,11 +119,14 @@ We have created a special case of read_prep called **read_prep_env** that can be
 
 ### Example command line to run Eukfinder read_prep_env
 
+```text
      conda activate Eukfinder
 
-     Eukfinder read_prep_env  --r1 "R1.fastq" --r2 "R2.fastq" -n 10 --hcrop 10  \
+     Eukfinder read_prep_env  --r1 Raw_R1.fastq --r2 Raw_R2.fastq -n 10 --hcrop 10  \
                               -l 15 -t 15 --wsize 40 --qscore 25 --mlen 40  \
-                              -i "adaptor_file"  -o "output_prefix"  --mhlen40 
+                              -i Adaptor.fa  -o OUTPUT_PREIFX  --mhlen 40 \
+                              [--cdb Centrifuge_DB_common_filename_prefix]
+```
 
 
 
@@ -128,10 +135,15 @@ We have created a special case of read_prep called **read_prep_env** that can be
 
 
 ### Usage
-     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n NUMBER_OF_THREADS
-                                 -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE 
-                                 -e E_VALUE --pid PID --cov COV --max_m MAX_M
-                                 --mhlen MHLEN --pclass PCLASS --uclass UCLASS
+
+```text
+     Eukfinder short_seqs [-h] --r1 R1 --r2 R2 --un UN -o OUT_NAME -n NUMBER_OF_THREADS \
+                                 -z NUMBER_OF_CHUNKS -t TAXONOMY_UPDATE  \
+                                 -e E_VALUE --pid PID --cov COV --max_m MAX_M  \
+                                 --mhlen MHLEN --pclass PCLASS --uclass UCLASS  \
+                                 [-p PLAST_DB -m PLAST_MAP --cdb Centrifuge_DB_common_filename_prefix]
+```
+
 
 
 
@@ -214,16 +226,27 @@ Please make sure to run it inside a folder where you have permission to write fi
 
 ### Example command to run Eukfinder short_seqs
 
+```text
      conda activate Eukfinder
 
-     Eukfinder short_seqs --r1 "paired_R1.fastq" --r2 "paired_R2.fastq" --un "unpaired.fastq" \
+     Eukfinder short_seqs --r1 "paired_prep_R1.fastq" --r2 "paired_prep_R2.fastq" --un "unpaired_prep.fastq" \
                           -o output_prefix -n 10 -z 10 -t T --max_m 100 \
-                          -e 0.01 --pid 60 --cov 30  --mhlen 50  \
-                          --pclass "read_prep_paired_results_file" --uclass "read_prep_unpaired_results_file" 
+                          -e 0.01 --pid 80 --cov 30  --mhlen 50  \
+                          --pclass "Centrifuge_paired_results_file" --uclass "Centrifuge_unpaired_results_file" 
+```
 
+- **Important Note:**
 
+If you didn't download the whole databases using default setting, you need to add arguments for databases:
 
-
+```text
+     Eukfinder short_seqs --r1 "paired_prep_R1.fastq" --r2 "paired_prep_R2.fastq" --un "unpaired_prep.fastq" \
+                          -o output_prefix -n 10 -z 10 -t T --max_m 100 \
+                          -e 0.01 --pid 80 --cov 30  --mhlen 50  \
+                          --pclass "Centrifuge_paired_results_file" --uclass "Centrifuge_unpaired_results_file" \
+                          --cdb Centrifuge_DB_common_filename_prefix \
+                          -p /path/to/PLAST_DB -m /path/to/PLAST_map
+```
                      
 ### Expected output from Eukfinder short_seqs
 
