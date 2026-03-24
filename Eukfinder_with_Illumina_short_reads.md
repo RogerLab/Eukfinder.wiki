@@ -153,13 +153,13 @@ We have created a special case of read_prep called **read_prep_env** that can be
 **Description**
 
 &nbsp; --r1, --reads-r1 &nbsp; R1 &nbsp; </p>
-- left fastq file from Eukfinder read_prep (output_prefix_p.1.fastq from read_prep) </p>
+- left fastq file from Eukfinder read_prep (output_prefix_p.1.fastq    from read_prep) </p>
 
 &nbsp; --r2, --reads-r2 &nbsp; R2 &nbsp; 
-- right fastq file from Eukfinder read_prep (output_prefix_p.2.fastq from read_prep)</p>
+- right fastq file from Eukfinder read_prep (output_prefix_p.2.fastq   from read_prep)</p>
 
 &nbsp; --un, --un-pair-reads &nbsp; UN &nbsp; 
-- unpaired fastq file from Eukfinder read_prep (output_prefix_un.fastq from read_prep) </p>
+- unpaired fastq file from Eukfinder read_prep (output_prefix_un.fastq   from read_prep) </p>
 
 &nbsp;&nbsp; -o, --out_name &nbsp; OUT_NAME &nbsp; 
 - prefix for output results</p>
@@ -207,7 +207,7 @@ Please make sure to run it inside a folder where you have permission to write fi
 **optional arguments:** 
 
 &nbsp; -h, --help &nbsp;
-- shows the usage and list of parameters and exit</p>
+- shows the usage and list of parameters and exit</p></p> 
 &nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
 - path to downloaded (or created) PLAST database</p>
 
