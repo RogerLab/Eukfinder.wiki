@@ -28,8 +28,8 @@ It must not include any path (e.g., /home/user/output_prefix will cause an error
 Eukfinder saves all outputs to the current directory, and assumes it is writable.
 Please make sure to run it inside a folder where you have permission to write files.
 
-&nbsp; --mhlen, --min-hit-length &nbsp; MHLEN &nbsp; 
- - minimum hit length for Centrifuge searches 
+&nbsp; --mhlen, --min-hit-length  &nbsp; MHLEN &nbsp; 
+- minimum hit length for Centrifuge searches it controls the minimum sequence length required for Centrifuge classification matches. Purpose is to filter out spurious short matches. A value of 50 works well for most datasets; lower values (e.g., 30-40) are more sensitive, catch shorter reads, but higher false-positive rate; higher values (e.g., 60-100) are more stringent, fewer false positives, but may miss real eukaryotic sequences</p>
 
 &nbsp;&nbsp; -n, --number-of-threads  &nbsp; NUMBER_OF_THREADS &nbsp; 
 - number of threads, controls parallelization. Set based on available CPU cores. Higher values speed up processing but increase memory usage.</p>
