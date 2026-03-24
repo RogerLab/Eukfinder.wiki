@@ -35,7 +35,7 @@ Please make sure to run it inside a folder where you have permission to write fi
  - number of threads
  
 &nbsp;&nbsp; -z, --number-of-chunks &nbsp; NUMBER_OF_CHUNKS &nbsp; 
-- number of chunks the input files is split into for processing with PLAST</p>
+- number of chunks the input files is split into for processing with PLAST. Higher values reduce memory per chunk put increase overhead. Recommendation is to use 2-4 for most datasets, for very large samples (>100M reads) try 4-8. </p>
 
 &nbsp;&nbsp; -t, --taxonomy-update  &nbsp; TAXONOMY_UPDATE &nbsp; 
 - set to True the first time you run otherwise set to False</p>
@@ -76,7 +76,7 @@ Please make sure to run it inside a folder where you have permission to write fi
      conda activate Eukfinder
 
      Eukfinder long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
-                                    -n 48 -z 6 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 
+                                    -n 48 -z 2 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 
 ```
 
 
