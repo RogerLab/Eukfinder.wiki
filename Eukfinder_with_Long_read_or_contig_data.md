@@ -41,13 +41,13 @@ Please make sure to run it inside a folder where you have permission to write fi
 - set to True the first time you run otherwise set to False</p>
 
 &nbsp;&nbsp; -e, --e-value  &nbsp; E_VALUE &nbsp; 
-- e-value threshold for PLAST searches</p>
+- e-value threshold for PLAST searches; lower values = more strigent</p>
 
-&nbsp; --pid, --percent_id  &nbsp; PID &nbsp; 
-- percent identity to be used for PLAST searches</p>
+&nbsp;&nbsp; --pid, --percent_id  &nbsp; PID &nbsp; 
+- percent identity to be used for PLAST searches; higher values = more stringent</p>
 
-&nbsp; --cov, --coverage  &nbsp; COV &nbsp; 
-- percent coverage to be used for PLAST searches</p>
+&nbsp;&nbsp; --cov, --coverage  &nbsp; COV &nbsp; 
+- percent coverage to be used for PLAST searches; higher value = more stringent</p>
 
 &nbsp; 
 ## optional arguments:
