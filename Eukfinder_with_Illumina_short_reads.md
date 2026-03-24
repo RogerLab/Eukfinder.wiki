@@ -170,25 +170,25 @@ Eukfinder saves all outputs to the current directory, and assumes it is writable
 Please make sure to run it inside a folder where you have permission to write files.
 
 &nbsp;&nbsp; -n, --number-of-threads  &nbsp; NUMBER_OF_THREADS &nbsp; 
-- number of threads</p>
+- number of threads, controls parallelization. Set based on available CPU cores. Higher values speed up processing but increase memory usage.</p>
 
 &nbsp;&nbsp; -z, --number-of-chunks &nbsp; NUMBER_OF_CHUNKS &nbsp; 
-- number of chunks the input files is split into for processing with PLAST</p>
+- number of chunks the input files is split into for processing with PLAST. Higher values reduce memory per chunk put increase overhead. Recommendation is to use 2-4 for most datasets, for very large samples (>100M reads) try 4-8. </p>
 
 &nbsp;&nbsp; -t, --taxonomy-update  &nbsp; TAXONOMY_UPDATE &nbsp; 
 - set to True the first time you run otherwise set to False</p>
 
 &nbsp;&nbsp; -e, --e-value  &nbsp; E_VALUE &nbsp; 
-- e-value threshold for PLAST searches</p>
+- e-value threshold for PLAST searches; lower values = more strigent</p>
 
 &nbsp; --pid, --percent_id  &nbsp; PID &nbsp; 
-- percent identity to be used for PLAST searches</p>
+- percent identity to be used for PLAST searches; higher values = more stringent</p>
 
 &nbsp; --cov, --coverage  &nbsp; COV &nbsp; 
-- percent coverage to be used for PLAST searches</p>
+- percent coverage to be used for PLAST searches; higher value = more stringent</p>
 
 &nbsp; --mhlen, --min-hit-length  &nbsp; MHLEN &nbsp; 
-- minimum hit length for Centrifuge searches </p>
+- minimum hit length for Centrifuge searches it controls the minimum sequence length required for Centrifuge classification matches. Purpose is to filter out spurious short matches. A value of 50 works well for most datasets; lower values (e.g., 30-40) are more sensitive, catch shorter reads, but higher false-positive rate; higher values (e.g., 60-100) are more stringent, fewer false positives, but may miss real eukaryotic sequences</p>
 
 &nbsp; --pclass, --p-reads-class  &nbsp;  PCLASS &nbsp; 
 - file name for classification results of paired reads from Eukfinder read_prep (output_prefix_centrifuge_P)<p>
@@ -197,7 +197,7 @@ Please make sure to run it inside a folder where you have permission to write fi
 - file name for for classification results of un-paired reads from Eukfinder read_prep (output_prefix_centrifuge_UP)</p>
 
 &nbsp; --max_m, --max_memory  &nbsp; MAX_M &nbsp; 
-- maximum allocated memory for metaSPAde assembly</p>
+- maximum allocated memory for metaSPAde assembly Controls RAM allocated to metaSPAdes assembly. Suggest 300 GB but typical range is 100-400 GB, set to ~80% of available RAM is a good gauge. </p>
 
 &nbsp; 
 
@@ -207,7 +207,8 @@ Please make sure to run it inside a folder where you have permission to write fi
 **optional arguments:** 
 
 &nbsp; -h, --help &nbsp;
-- shows the usage and list of parameters and exit</p></p> 
+- shows the usage and list of parameters and exit</p> 
+
 &nbsp;&nbsp; -p, --plast-database  &nbsp; PLAST_DATABASE &nbsp; 
 - path to downloaded (or created) PLAST database</p>
 
@@ -230,7 +231,7 @@ Please make sure to run it inside a folder where you have permission to write fi
      conda activate Eukfinder
 
      Eukfinder short_seqs --r1 "paired_prep_R1.fastq" --r2 "paired_prep_R2.fastq" --un "unpaired_prep.fastq" \
-                          -o output_prefix -n 10 -z 10 -t T --max_m 100 \
+                          -o output_prefix -n 20 -z 2 -t T --max_m 100 \
                           -e 0.01 --pid 80 --cov 30  --mhlen 50  \
                           --pclass "Centrifuge_paired_results_file" --uclass "Centrifuge_unpaired_results_file" 
 ```
@@ -241,7 +242,7 @@ If you didn't download the whole databases using default setting, you need to ad
 
 ```text
      Eukfinder short_seqs --r1 "paired_prep_R1.fastq" --r2 "paired_prep_R2.fastq" --un "unpaired_prep.fastq" \
-                          -o output_prefix -n 10 -z 10 -t T --max_m 100 \
+                          -o output_prefix -n 20 -z 2 -t T --max_m 100 \
                           -e 0.01 --pid 80 --cov 30  --mhlen 50  \
                           --pclass "Centrifuge_paired_results_file" --uclass "Centrifuge_unpaired_results_file" \
                           --cdb Centrifuge_DB_common_filename_prefix \
@@ -273,6 +274,19 @@ contains folders of intermediate results
 
 
 
+**Optimizing parameters for precision vs. recall**</p>
+</p>
+ "Strict" mode (high precision, lower recall)</p>
 
+ &nbsp;    --mhlen 50 -e 0.01 --pid 60 --cov 30 </p>
+
+ &nbsp;   use Euk output only 
+   </p>
+
+ "Lenient" mode (balanced precision/recall)</p>
+
+  &nbsp;    --mhlen 30 -e 0.05 --pid 50 --cov 10</p>
+
+  &nbsp;   use EUnk output 
   
 
