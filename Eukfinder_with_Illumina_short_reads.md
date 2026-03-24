@@ -52,13 +52,13 @@
   --mlen, --min-length &nbsp; MLEN &nbsp; 
   - minimum length of read after trimming to be kept by trimmomatic
 
-  --mhlen, --min-hit-length &nbsp;  MHLEN &nbsp; 
-  - minimum hit length by Centrifuge searches
+ --mhlen, --min-hit-length  &nbsp; MHLEN &nbsp; 
+- minimum hit length for Centrifuge searches it controls the minimum sequence length required for Centrifuge classification matches. Purpose is to filter out spurious short matches. A value of 50 works well for most datasets; lower values (e.g., 30-40) are more sensitive, catch shorter reads, but higher false-positive rate; higher values (e.g., 60-100) are more stringent, fewer false positives, but may miss real eukaryotic sequences</p>
 
-  --hg, --host-genome &nbsp;  HG &nbsp; 
+ --hg, --host-genome &nbsp;  HG &nbsp; 
   - path to host genome sequence, used for removal of host sequences (NOTE you must specify a host genome)
 
-  -o, --out_name &nbsp;  OUT_NAME &nbsp; 
+ -o, --out_name &nbsp;  OUT_NAME &nbsp; 
   - prefix to be used for output files
 
   - **Important Note:**
