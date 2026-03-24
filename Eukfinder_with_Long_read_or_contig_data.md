@@ -31,8 +31,8 @@ Please make sure to run it inside a folder where you have permission to write fi
 &nbsp; --mhlen, --min-hit-length &nbsp; MHLEN &nbsp; 
  - minimum hit length for Centrifuge searches 
 
-&nbsp; -n, --number-of-threads &nbsp; NUMBER_OF_THREADS &nbsp; 
- - number of threads
+&nbsp;&nbsp; -n, --number-of-threads  &nbsp; NUMBER_OF_THREADS &nbsp; 
+- number of threads, controls parallelization. Set based on available CPU cores. Higher values speed up processing but increase memory usage.</p>
  
 &nbsp;&nbsp; -z, --number-of-chunks &nbsp; NUMBER_OF_CHUNKS &nbsp; 
 - number of chunks the input files is split into for processing with PLAST. Higher values reduce memory per chunk put increase overhead. Recommendation is to use 2-4 for most datasets, for very large samples (>100M reads) try 4-8. </p>
