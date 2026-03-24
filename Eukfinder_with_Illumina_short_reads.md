@@ -275,18 +275,13 @@ contains folders of intermediate results
 
 
 **Optimizing parameters for precision vs. recall**</p>
-</p>
- "Strict" mode (high precision, lower recall)</p>
+"Strict" mode (high precision, lower recall)</p>
 
- &nbsp;    --mhlen 50 -e 0.01 --pid 60 --cov 30 </p>
+&nbsp;   --mhlen 50 -e 0.01 --pid 60 --cov 30&nbsp;
+&nbsp;  use Euk output only</p>
 
- &nbsp;   use Euk output only 
-   </p>
+"Lenient" mode (balanced precision/recall)</p>
+&nbsp;   --mhlen 30 -e 0.05 --pid 50 --cov 10&nbsp;
+&nbsp;  use EUnk output</p>
 
- "Lenient" mode (balanced precision/recall)</p>
-
-  &nbsp;    --mhlen 30 -e 0.05 --pid 50 --cov 10</p>
-
-  &nbsp;   use EUnk output 
-  
 
