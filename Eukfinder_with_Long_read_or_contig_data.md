@@ -6,7 +6,7 @@
 
 
 ## Usage
-     Eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN 
+     eukfinder long_seqs [-h] -l LONG_SEQS -o OUT_NAME --mhlen MHLEN 
                                 -n NUMBER_OF_THREADS -z NUMBER_OF_CHUNKS 
                                 -t TAXONOMY_UPDATE -e E_VALUE --pid PID --cov COV
                                 
@@ -75,7 +75,7 @@ Please make sure to run it inside a folder where you have permission to write fi
 ```
      conda activate Eukfinder
 
-     Eukfinder long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
+     eukfinder long_seqs -l "long_read.fq or contig.fa file" -o output_prefix  \
                                     -n 48 -z 2 -t False  -e 0.01 --pid 60 --cov 30 --mhlen 100 
 ```
 
